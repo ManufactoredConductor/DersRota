@@ -49,9 +49,9 @@ Görevler [GitHub issue panosunda](https://github.com/ManufactoredConductor/Ders
 
 ## Veri modeli
 
-![DersRota ER diyagramı](docs/er-diyagrami.png)
+![DersRota ER diyagramı](Docs/er-diyagrami.png)
 
-Tablo açıklamaları, düzenlenebilir diyagram ve 3NF kontrolü: [docs/er-diyagrami.md](docs/er-diyagrami.md)
+Tablo açıklamaları, düzenlenebilir diyagram ve 3NF kontrolü: [Docs/er-diyagrami.md](Docs/er-diyagrami.md)
 
 ## Risk listesi
 
