@@ -11,7 +11,7 @@ from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
-from api.rotalar import dersler, donemler, ogrenciler
+from api.rotalar import dersler, donemler, kayitlar, ogrenciler, planlar
 
 app = FastAPI(title="DersRota API")
 
@@ -26,6 +26,8 @@ app.add_middleware(
 app.include_router(ogrenciler.router)
 app.include_router(dersler.router)
 app.include_router(donemler.router)
+app.include_router(kayitlar.router)
+app.include_router(planlar.router)
 
 
 @app.get("/saglik", tags=["Sağlık"])
