@@ -17,6 +17,8 @@ erDiagram
     Donem ||--o{ DonemPlani : "için hazırlanır"
     Ogrenci ||--o{ AI_Oneri : "öneri alır"
     DonemPlani |o--o{ AI_Oneri : "için üretilir"
+    AI_Oneri ||--o{ AI_OneriDers : "ders önerir"
+    Ders ||--o{ AI_OneriDers : "önerilir"
 
     Ogrenci {
         int id PK
@@ -69,6 +71,11 @@ erDiagram
         string durum "kullanıcı kararı"
         string model_surumu
         datetime olusturma_tarihi
+    }
+    AI_OneriDers {
+        int oneri_id PK, FK
+        int ders_id PK, FK
+        string kaynak PK "ai veya kullanici"
     }
 ```
 
@@ -162,6 +169,18 @@ Diyagramın resim hali: [er-diyagrami.png](er-diyagrami.png)
 | model_surumu | VARCHAR(50) | NOT NULL | Öneriyi üreten model ve sürümü |
 | olusturma_tarihi | DATETIME | NOT NULL | Önerinin üretildiği zaman |
 
+### AI_OneriDers
+
+3. haftada `db/migration_002.sql` ile eklendi (P3-15, #23).
+
+| Alan | Tip | Anahtar / kısıt | Açıklama |
+|---|---|---|---|
+| oneri_id | INTEGER | PK, FK → AI_Oneri.id | İlgili öneri |
+| ders_id | INTEGER | PK, FK → Ders.id | Önerilen veya onun yerine seçilen ders |
+| kaynak | VARCHAR(10) | PK, NOT NULL | `ai`: AI'nin önerdiği ders, `kullanici`: öneri düzenlenirken seçilen ders |
+
+Üç alan birlikte birincil anahtardır. Tablo eklenmeden önceki örnek önerilerin burada satırı yoktur.
+
 ## Şartnamedeki modele göre değişiklikler
 
 | Değişiklik | Gerekçe |
@@ -170,10 +189,11 @@ Diyagramın resim hali: [er-diyagrami.png](er-diyagrami.png)
 | `DersKaydi.donem_id` | Dersin hangi dönemde alındığını gösterir; tekrar alınan dersleri ayırır ve aynı dönemde çift kaydı engeller. |
 | `Donem.maks_akts` | AKTS sınırı kodda sabit kalmaz, veriden okunur (AC-03). |
 | `AI_Oneri.uyari`, `model_surumu`, `olusturma_tarihi` | Uyarı alanı, model sürümü ve öneri geçmişi istenmektedir (şartname bölüm 5, P3-15). |
+| `AI_OneriDers` tablosu | Önerilen ders yalnızca metinde geçmez, kural motoruna yeniden verilebilir ve düzenlemede neyin değiştiği görülür. |
 
 ## 3NF kontrolü
 
 - **1NF:** Her alan tek değer tutar. Ön koşullar ve plan dersleri ayrı satırlardadır.
-- **2NF:** Bileşik anahtarlı tek tablo `DersOnkosul`'dur ve anahtar dışında alanı yoktur.
+- **2NF:** Bileşik anahtarlı tablolar `DersOnkosul` ve `AI_OneriDers`'tir, ikisinin de anahtar dışında alanı yoktur.
 - **3NF:** Ders adı ve AKTS yalnızca `Ders` tablosundadır. Planın toplam AKTS'si saklanmaz, hesaplanır.
 - **Dikkat edilecek nokta:** `AI_Oneri.plan_id` doluyken öğrenciye plan üzerinden de ulaşılabilir. `plan_id` boş olabildiği için `ogrenci_id` bilinçli olarak tutulur; ikisi doluysa uygulama aynı öğrenciye ait olduklarını denetler.

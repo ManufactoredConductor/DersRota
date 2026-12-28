@@ -55,7 +55,7 @@ def baglan(yol):
 
 
 def kur(baglanti):
-    for dosya in ("schema.sql", "seed.sql"):
+    for dosya in ("schema.sql", "seed.sql", "migration_002.sql"):
         baglanti.executescript((KLASOR / dosya).read_text(encoding="utf-8"))
 
 

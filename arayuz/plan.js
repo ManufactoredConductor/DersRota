@@ -134,6 +134,7 @@ async function taslagiDenetle() {
   denetimNo += 1;
   const buDenetim = denetimNo;
   denetimiTemizle("Denetleniyor…");
+  kartlariDenetle();  // öneri kartlarının kural sonucu da plana göre değişir
   try {
     const denetim = await istek("/planlar/denetle", "POST", planBilgileri());
     if (buDenetim === denetimNo) denetimiCiz(denetim);
@@ -153,7 +154,7 @@ function plandanCikilabilirMi() {
 
 // Kayıt veya silme sürerken planla ilgili bütün denetimler kapatılır.
 function planKilitle(kilitli) {
-  for (const id of ["plan-alanlari", "plan-secimi", "yeni-plan"]) bul(id).disabled = kilitli;
+  for (const id of ["plan-alanlari", "plan-secimi", "yeni-plan", "oneri-alanlari"]) bul(id).disabled = kilitli;
   ogrenciSeciminiKilitle(kilitli);
 }
 
@@ -187,6 +188,7 @@ async function planiSil() {
   try {
     await istek(`/planlar/${taslak.id}`, "DELETE");
     veri.planlar = veri.planlar.filter((plan) => plan.id !== taslak.id);
+    onerileriTemizle();
     planiAc();
     akademikDurumuCiz();
     mesajGoster("plan-mesaj", "Plan silindi.", "basari");
@@ -205,10 +207,13 @@ bul("plan-secimi").addEventListener("change", (olay) => {
     return;
   }
   const id = Number(olay.target.value);
+  onerileriTemizle();
   planiAc(veri.planlar.find((plan) => plan.id === id));
 });
 bul("yeni-plan").addEventListener("click", () => {
-  if (plandanCikilabilirMi()) planiAc();
+  if (!plandanCikilabilirMi()) return;
+  onerileriTemizle();
+  planiAc();
 });
 bul("ders-ekle").addEventListener("click", dersEkle);
 bul("donem-secimi").addEventListener("change", () => {
