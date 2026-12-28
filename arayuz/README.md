@@ -11,6 +11,7 @@
 | `profil.js` | Öğrenci listesi ve profil formu |
 | `akademik-durum.js` | Tamamlanan, devam eden, başarısız ve planlanan dersler |
 | `plan.js` | Dönem planı, denetim sonucu, kaydetme ve silme |
+| `oneri.js` | AI önerileri, karar düğmeleri ve öneri geçmişi (P3-14, #19) |
 | `uygulama.js` | Sayfanın açılışı ve öğrenci değiştirme |
 
 Kurallar JavaScript'te yazılı değildir. Plan her değiştiğinde API'ye gönderilir ve `api/kural_motoru.py` sonucu gösterilir.
@@ -26,7 +27,13 @@ python -m pip install -r requirements.txt
 python db/init_db.py
 ```
 
-`db.sqlite3 zaten var` mesajı çıkarsa veri tabanı hazırdır, devam edin.
+`db.sqlite3 zaten var` mesajı çıkarsa veri tabanını silmeden yeni sürüme geçirin:
+
+```
+python db/guncelle.py
+```
+
+AI önerisi için ayrıca `.env` dosyası gerekir: [Docs/ai-kullanimi.md](../Docs/ai-kullanimi.md). Dosya yoksa öneri dışındaki her şey çalışır.
 
 ## Çalıştırma
 
@@ -65,6 +72,8 @@ AKTS aşımını görmek için `ogrenci_c` öğrencisini seçip Plan 3'ü açın
 |---|---|
 | API'ye ulaşılamıyor | 1. pencerenin açık olduğunu ve adresin 5500 portu olduğunu kontrol edin |
 | Veri tabanı bulunamadı | `python db/init_db.py` çalıştırın |
+| Veri tabanı eski sürümde | `python db/guncelle.py` çalıştırın |
+| AI servisi ayarlanmamış | `.env` dosyasını oluşturup API'yi yeniden başlatın |
 
 ## 2. haftada eklenen API uçları
 
@@ -94,3 +103,25 @@ Ayrıntılı denemek için: http://127.0.0.1:8000/docs
 ```
 
 İhlali olan plan taslak olarak kaydedilir. `"durum": "onaylandi"` gönderilirse 409 döner.
+
+## 3. haftada eklenen API uçları
+
+| Yol | Yöntem | Görevi |
+|---|---|---|
+| `/oneriler` | POST | AI'den öneri ister, denetler ve kaydeder |
+| `/oneriler/{id}/karar` | PUT | Kabul, ret veya düzenleme kararını kaydeder |
+| `/ogrenciler/{id}/oneriler` | GET | Öneri geçmişi, en yeni önce |
+
+**POST /oneriler**, yanıt 201. `plan_id` isteğe bağlıdır:
+
+```json
+{"ogrenci_id": 1, "donem_id": 6, "ders_idler": [17], "plan_id": null}
+```
+
+**PUT /oneriler/{id}/karar**, yanıt 200. `ders_id` yalnızca `duzenlendi` kararında gerekir:
+
+```json
+{"karar": "duzenlendi", "donem_id": 6, "ders_idler": [17], "ders_id": 10}
+```
+
+Ders o anki plana eklenemiyorsa 409 döner ve karar kaydedilmez. Bu uç planı değiştirmez: dersi ekrandaki plana arayüz ekler, plan her zamanki gibi kaydedilir.

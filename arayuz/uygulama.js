@@ -6,6 +6,7 @@ function bolumleriGoster({ profil, ogrenciVar }) {
   bul("profil").hidden = !profil;
   bul("akademik-durum").hidden = !ogrenciVar;
   bul("plan").hidden = !ogrenciVar;
+  bul("oneriler").hidden = !ogrenciVar;
 }
 
 function ogrenciyiKapat() {
@@ -13,6 +14,7 @@ function ogrenciyiKapat() {
   veri.kayitlar = [];
   veri.planlar = [];
   taslak.degisti = false;
+  onerileriTemizle();
   adresiGuncelle();
   ogrenciListesiniCiz();
 }
@@ -34,7 +36,9 @@ async function ogrenciAc(id, planId = null) {
     ogrenciListesiniCiz();
     profiliCiz();
     akademikDurumuCiz();
+    onerileriTemizle();
     planiAc(plan);
+    gecmisiYukle();  // beklenmez: geçmiş alınamasa da plan kullanılabilir
     if (planId && !plan) mesajGoster("plan-mesaj", "Adresteki plan bulunamadı, yeni plan açıldı.");
     bolumleriGoster({ profil: true, ogrenciVar: true });
     mesajGoster("genel-mesaj", "");

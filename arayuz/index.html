@@ -36,7 +36,8 @@
         <small id="takma-ad-not">Gerçek ad veya öğrenci numarası yazmayın.</small>
 
         <label for="hedef">Akademik hedef</label>
-        <textarea id="hedef" rows="3"></textarea>
+        <textarea id="hedef" rows="3" aria-describedby="hedef-not"></textarea>
+        <small id="hedef-not">Öneri istediğinizde hedefiniz AI servisine gönderilir. Kişisel bilgi yazmayın.</small>
 
         <label for="seviye">Seviye</label>
         <select id="seviye">
@@ -113,6 +114,22 @@
       </form>
       <div id="plan-mesaj" class="mesaj" role="status" hidden></div>
     </section>
+
+    <section id="oneriler" aria-labelledby="oneri-baslik" hidden>
+      <h2 id="oneri-baslik">AI önerileri</h2>
+      <p class="not">AI önerileri tavsiyedir, resmî akademik danışmanlık kararının yerine geçmez.</p>
+
+      <!-- fieldset, plan kaydedilirken veya karar gönderilirken bütün düğmeleri kapatır -->
+      <fieldset id="oneri-alanlari" aria-labelledby="oneri-baslik">
+        <p>Öneri, profilinizdeki kayıtlı hedefe, derslerinize ve ekrandaki plana göre hazırlanır.</p>
+        <button type="button" id="oneri-iste" class="ana">Öneri iste</button>
+        <div id="oneri-mesaj" class="mesaj" role="status" tabindex="-1" hidden></div>
+        <div id="oneri-kartlari"></div>
+
+        <h3>Öneri geçmişi</h3>
+        <ul id="oneri-gecmisi" class="oneri-gecmisi"></ul>
+      </fieldset>
+    </section>
   </main>
 
   <script src="ayarlar.js"></script>
@@ -120,6 +137,7 @@
   <script src="profil.js"></script>
   <script src="akademik-durum.js"></script>
   <script src="plan.js"></script>
+  <script src="oneri.js"></script>
   <script src="uygulama.js"></script>
 </body>
 </html>

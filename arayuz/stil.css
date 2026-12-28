@@ -102,3 +102,31 @@ button:disabled { opacity: .55; cursor: wait; }
 .mesaj.basari { background: var(--basari-zemin); }
 .ihlal, .mesaj.hata { background: var(--hata-zemin); color: var(--hata); }
 .uyari { background: var(--uyari-zemin); color: var(--uyari); }
+
+/* ---------- AI önerileri ---------- */
+
+@media (min-width: 860px) {
+  /* Öneriler planın altında durur, sol sütundaki akademik durum iki satıra yayılır. */
+  main { grid-template-rows: auto auto 1fr; }
+  #akademik-durum { grid-column: 1; grid-row: 2 / span 2; }
+  #oneriler { grid-column: 2; grid-row: 3; padding: 24px; }
+}
+
+#oneriler fieldset { margin: 0; padding: 0; border: 0; }
+#oneriler p { overflow-wrap: anywhere; }
+.oneri-karti { margin: 12px 0; padding: 12px 16px; border: 1px solid var(--cizgi); border-radius: 8px; }
+.oneri-karti h3 { margin: 0 0 8px; }
+.oneri-karti p { margin: 0 0 8px; }
+.oneri-karti small { display: block; margin-top: 12px; }
+.oneri-karti .uyari, .kural { padding: 10px 12px; border-radius: 6px; }
+.kural { background: var(--zemin); }
+.kural.uygun { background: var(--basari-zemin); color: var(--ana); }
+.kural.ihlal { background: var(--hata-zemin); color: var(--hata); }
+.etiket { padding: 2px 8px; border: 1px solid var(--ana); border-radius: 4px; color: var(--ana); font-size: .8rem; text-transform: uppercase; }
+.oneri-karti button:disabled { cursor: not-allowed; }
+.oneri-gecmisi { margin: 0; padding: 0; list-style: none; }
+.oneri-gecmisi li { padding: 8px 0; border-bottom: 1px solid var(--cizgi); overflow-wrap: anywhere; }
+.oneri-gecmisi li:last-child { border-bottom: 0; }
+.oneri-gecmisi summary { min-height: 32px; cursor: pointer; }
+.oneri-gecmisi small { display: block; }
+.oneri-gecmisi p { margin: 4px 0; }
