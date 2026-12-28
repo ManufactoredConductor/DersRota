@@ -1,0 +1,104 @@
+/* Renkler ve ölçüler tek yerde durur. */
+:root {
+  --zemin: #f3f5f4;
+  --kagit: #ffffff;
+  --yazi: #1b2a28;
+  --soluk: #56655f;
+  --cizgi: #cdd6d2;
+  --ana: #0b5d57;
+  --hata: #a3271b;
+  --hata-zemin: #fcebe8;
+  --uyari: #7a4b00;
+  --uyari-zemin: #fff3d9;
+  --basari-zemin: #e2f2ea;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 16px;
+  background: var(--zemin);
+  color: var(--yazi);
+  font: 16px/1.5 "Segoe UI", system-ui, sans-serif;
+}
+
+h1 { margin: 0; font-size: 1.6rem; color: var(--ana); }
+h2 { margin: 0 0 12px; font-size: 1.25rem; }
+h3 { margin: 18px 0 4px; font-size: 1rem; }
+small { color: var(--soluk); font-size: .875rem; }
+
+/* ---------- Sayfa düzeni: önce mobil, geniş ekranda iki sütun ---------- */
+
+.ust { display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: end; justify-content: space-between; }
+.ogrenci-sec { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.ogrenci-sec label { margin: 0; }
+.ogrenci-sec select { width: auto; min-width: 150px; }
+.not { margin: 12px 0 16px; color: var(--soluk); font-size: .9rem; }
+
+section { margin-bottom: 16px; padding: 16px; background: var(--kagit); border: 1px solid var(--cizgi); border-radius: 8px; }
+
+@media (min-width: 860px) {
+  main { display: grid; grid-template-columns: 340px 1fr; grid-template-rows: auto 1fr; gap: 16px; align-items: start; }
+  section { margin: 0; }
+  #plan { grid-column: 2; grid-row: 1 / span 2; padding: 24px; }
+  #secim-yok { grid-column: 1 / -1; }
+}
+
+/* ---------- Form ---------- */
+
+label { display: block; margin: 12px 0 4px; font-weight: 600; }
+input, select, textarea, button { min-height: 44px; font: inherit; color: inherit; border-radius: 6px; }
+input, select, textarea { width: 100%; padding: 8px 10px; background: var(--kagit); border: 1px solid #7f8f89; }
+textarea { display: block; resize: vertical; }
+fieldset { min-width: 0; margin: 20px 0 0; padding: 16px 0 0; border: 0; border-top: 1px solid var(--cizgi); }
+legend { float: left; width: 100%; padding: 0; margin-bottom: 8px; font-size: 1.1rem; font-weight: 600; }
+legend + * { clear: both; }
+
+button { padding: 8px 16px; background: var(--kagit); border: 1px solid #7f8f89; cursor: pointer; }
+button:hover { border-color: var(--ana); color: var(--ana); }
+button:disabled { opacity: .55; cursor: wait; }
+.ana { background: var(--ana); border-color: var(--ana); color: #fff; font-weight: 600; }
+.ana:hover { background: #084a45; color: #fff; }
+.tehlike { color: var(--hata); }
+.tehlike:hover { color: var(--hata); border-color: var(--hata); }
+:focus-visible { outline: 3px solid #e0a100; outline-offset: 2px; }
+
+#profil-kaydet { margin-top: 16px; }
+.satir { display: flex; gap: 8px; align-items: end; }
+.alan { flex: 1; min-width: 0; }
+.dugmeler { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+
+/* ---------- Ders listeleri ---------- */
+
+.ders-listesi { margin: 0; padding: 0; list-style: none; }
+.ders-listesi li { display: grid; grid-template-columns: 4.5rem 1fr auto; column-gap: 8px; align-items: start; padding: 8px 0; border-bottom: 1px solid var(--cizgi); }
+.ders-listesi li:last-child { border-bottom: 0; }
+.ders-listesi small { grid-column: 2; grid-row: 2; }
+.ders-listesi button { grid-column: 3; grid-row: 1 / span 2; align-self: center; }
+.ders-listesi span { overflow-wrap: anywhere; }
+.ders-listesi .bos { display: block; }
+.bos { color: var(--soluk); }
+
+/* ---------- AKTS göstergesi ---------- */
+
+.akts { margin-top: 16px; }
+.akts p { margin: 0 0 6px; }
+.akts strong { margin-right: 8px; font-size: 1.25rem; }
+.uygun #akts-sonuc { color: var(--ana); }
+.ihlalli #akts-sonuc { color: var(--hata); font-weight: 600; }
+.cubuk { position: relative; display: flex; height: 20px; background: var(--zemin); border: 1px solid var(--cizgi); }
+.cubuk span { background: var(--ana); border-right: 2px solid var(--kagit); }
+.ihlalli .cubuk span { background: var(--hata); }
+.cubuk i { position: absolute; top: -5px; bottom: -5px; width: 3px; margin-left: -2px; background: var(--yazi); }
+
+/* ---------- Mesajlar ---------- */
+
+.bulgular { margin: 12px 0 0; padding: 0; list-style: none; }
+.bulgular li, .mesaj { margin-bottom: 8px; padding: 10px 12px; border-radius: 6px; overflow-wrap: anywhere; }
+.mesaj { margin: 12px 0; background: #e8eeec; }
+.mesaj.basari { background: var(--basari-zemin); }
+.ihlal, .mesaj.hata { background: var(--hata-zemin); color: var(--hata); }
+.uyari { background: var(--uyari-zemin); color: var(--uyari); }

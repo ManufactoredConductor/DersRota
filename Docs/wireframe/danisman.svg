@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Segoe UI, Arial, sans-serif" role="img" aria-label="Danışman ekranı wireframe">
+<title>Danışman ekranı wireframe</title>
+<rect width="1200" height="700" fill="#fff"/>
+<text x="20" y="28" font-size="16" font-weight="700" fill="#1b2a28" text-anchor="start">Masaüstü</text>
+<rect x="20" y="40" width="800" height="485" rx="10" fill="#f3f5f4" stroke="#4a5a55"/>
+<rect x="20" y="40" width="800" height="44" rx="10" fill="#dfe5e2" stroke="#4a5a55"/>
+<text x="36" y="68" font-size="16" font-weight="700" fill="#1b2a28" text-anchor="start">DersRota</text>
+<text x="804" y="68" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="end">Öğrenci: ogrenci_c ▾</text>
+<text x="860" y="28" font-size="16" font-weight="700" fill="#1b2a28" text-anchor="start">Mobil</text>
+<rect x="860" y="40" width="320" height="640" rx="10" fill="#f3f5f4" stroke="#4a5a55"/>
+<rect x="860" y="40" width="320" height="44" rx="10" fill="#dfe5e2" stroke="#4a5a55"/>
+<text x="876" y="68" font-size="16" font-weight="700" fill="#1b2a28" text-anchor="start">DersRota</text>
+<text x="1164" y="68" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="end">ogrenci_c ▾</text>
+<text x="36" y="122" font-size="18" font-weight="700" fill="#1b2a28" text-anchor="start">Danışman görünümü</text>
+<text x="36" y="144" font-size="13" font-weight="400" fill="#56655f" text-anchor="start">Yalnızca okunur. Düzenleme düğmesi yoktur.</text>
+<rect x="36" y="158" width="376.0" height="76" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="50" y="184" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">ogrenci_c · 3. sınıf</text>
+<text x="50" y="208" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">Hedef: Yapay zekâ projesi</text>
+<rect x="36" y="250" width="376.0" height="152" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="50" y="276" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">Ders geçmişi</text>
+<text x="50" y="306" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL201</text>
+<text x="122" y="306" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">2025 Bahar · BA</text>
+<line x1="50" y1="317" x2="398.0" y2="317" stroke="#cdd6d2"/>
+<text x="50" y="340" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL203</text>
+<text x="122" y="340" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">2025 Bahar · AA</text>
+<line x1="50" y1="351" x2="398.0" y2="351" stroke="#cdd6d2"/>
+<text x="50" y="374" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL202</text>
+<text x="122" y="374" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">Devam ediyor</text>
+<line x1="50" y1="385" x2="398.0" y2="385" stroke="#cdd6d2"/>
+<rect x="428.0" y="158" width="376.0" height="244" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="442.0" y="184" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">2026 Bahar planı · Taslak</text>
+<text x="442.0" y="212" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL301</text>
+<text x="514.0" y="212" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">6 AKTS</text>
+<line x1="442.0" y1="223" x2="790.0" y2="223" stroke="#cdd6d2"/>
+<text x="442.0" y="246" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL303</text>
+<text x="514.0" y="246" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">5 AKTS</text>
+<line x1="442.0" y1="257" x2="790.0" y2="257" stroke="#cdd6d2"/>
+<text x="442.0" y="280" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">…</text>
+<text x="514.0" y="280" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">4 ders daha</text>
+<line x1="442.0" y1="291" x2="790.0" y2="291" stroke="#cdd6d2"/>
+<text x="442.0" y="326" font-size="16" font-weight="700" fill="#1b2a28" text-anchor="start">31 / 30 AKTS</text>
+<rect x="442.0" y="340" width="348.0" height="44" rx="4" fill="#fcebe8" stroke="#a3271b"/>
+<text x="452.0" y="367" font-size="14" font-weight="700" fill="#a3271b" text-anchor="start">İhlal: AKTS sınırı aşıldı</text>
+<rect x="36" y="418" width="768" height="86" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="50" y="444" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">AI önerileri ve öğrencinin kararı</text>
+<text x="50" y="474" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL301</text>
+<text x="122" y="474" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">Karar bekliyor</text>
+<line x1="50" y1="485" x2="790" y2="485" stroke="#cdd6d2"/>
+<text x="876" y="122" font-size="18" font-weight="700" fill="#1b2a28" text-anchor="start">Danışman görünümü</text>
+<text x="876" y="144" font-size="13" font-weight="400" fill="#56655f" text-anchor="start">Yalnızca okunur. Düzenleme düğmesi yoktur.</text>
+<rect x="876" y="158" width="288" height="76" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="890" y="184" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">ogrenci_c · 3. sınıf</text>
+<text x="890" y="208" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">Hedef: Yapay zekâ projesi</text>
+<rect x="876" y="250" width="288" height="152" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="890" y="276" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">Ders geçmişi</text>
+<text x="890" y="306" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL201</text>
+<text x="962" y="306" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">2025 Bahar · BA</text>
+<line x1="890" y1="317" x2="1150" y2="317" stroke="#cdd6d2"/>
+<text x="890" y="340" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL203</text>
+<text x="962" y="340" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">2025 Bahar · AA</text>
+<line x1="890" y1="351" x2="1150" y2="351" stroke="#cdd6d2"/>
+<text x="890" y="374" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL202</text>
+<text x="962" y="374" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">Devam ediyor</text>
+<line x1="890" y1="385" x2="1150" y2="385" stroke="#cdd6d2"/>
+<rect x="876" y="418" width="288" height="140" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="890" y="444" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">2026 Bahar planı · Taslak</text>
+<text x="890" y="474" font-size="16" font-weight="700" fill="#1b2a28" text-anchor="start">31 / 30 AKTS</text>
+<rect x="890" y="488" width="260" height="44" rx="4" fill="#fcebe8" stroke="#a3271b"/>
+<text x="900" y="515" font-size="14" font-weight="700" fill="#a3271b" text-anchor="start">İhlal: AKTS sınırı aşıldı</text>
+<rect x="876" y="574" width="288" height="86" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="890" y="600" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">AI önerileri ve öğrencinin kararı</text>
+<text x="890" y="630" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL301</text>
+<text x="962" y="630" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">Karar bekliyor</text>
+<line x1="890" y1="641" x2="1150" y2="641" stroke="#cdd6d2"/>
+</svg>

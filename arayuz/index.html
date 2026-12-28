@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DersRota</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header class="ust">
+    <h1>DersRota</h1>
+    <div class="ogrenci-sec">
+      <label for="ogrenci-secimi">Öğrenci</label>
+      <select id="ogrenci-secimi"></select>
+      <button type="button" id="yeni-profil">Yeni profil</button>
+    </div>
+  </header>
+
+  <p class="not">
+    Buradaki akademik kurallar örnektir. Sonuçlar resmî akademik danışmanlık kararının yerine geçmez.
+  </p>
+
+  <!-- Bütün sayfayı ilgilendiren durumlar: yükleniyor, API'ye ulaşılamıyor -->
+  <div id="genel-mesaj" class="mesaj" role="status" hidden></div>
+  <button type="button" id="yeniden-dene" hidden>Yeniden dene</button>
+
+  <main id="icerik" hidden>
+    <p id="secim-yok" class="bos">Başlamak için bir öğrenci seçin veya yeni profil oluşturun.</p>
+
+    <section id="profil" aria-labelledby="profil-baslik" hidden>
+      <h2 id="profil-baslik">Profil</h2>
+      <form id="profil-formu">
+        <label for="takma-ad">Takma ad</label>
+        <input id="takma-ad" maxlength="50" required autocomplete="off" aria-describedby="takma-ad-not">
+        <small id="takma-ad-not">Gerçek ad veya öğrenci numarası yazmayın.</small>
+
+        <label for="hedef">Akademik hedef</label>
+        <textarea id="hedef" rows="3"></textarea>
+
+        <label for="seviye">Seviye</label>
+        <select id="seviye">
+          <option value="1">1. sınıf</option>
+          <option value="2">2. sınıf</option>
+          <option value="3">3. sınıf</option>
+          <option value="4">4. sınıf</option>
+        </select>
+
+        <button type="submit" id="profil-kaydet" class="ana">Profili kaydet</button>
+      </form>
+      <div id="profil-mesaj" class="mesaj" role="status" hidden></div>
+    </section>
+
+    <section id="akademik-durum" aria-labelledby="durum-baslik" hidden>
+      <h2 id="durum-baslik">Akademik durum</h2>
+      <h3>Tamamlanan</h3>
+      <ul id="tamamlanan" class="ders-listesi"></ul>
+      <h3>Devam eden</h3>
+      <ul id="devam-eden" class="ders-listesi"></ul>
+      <h3>Başarısız</h3>
+      <ul id="basarisiz" class="ders-listesi"></ul>
+      <h3>Planlanan</h3>
+      <ul id="planlanan" class="ders-listesi"></ul>
+    </section>
+
+    <section id="plan" aria-labelledby="plan-baslik" hidden>
+      <h2 id="plan-baslik">Dönem planı</h2>
+
+      <div class="satir">
+        <div class="alan">
+          <label for="plan-secimi">Kayıtlı planlar</label>
+          <select id="plan-secimi"></select>
+        </div>
+        <button type="button" id="yeni-plan">Yeni plan</button>
+      </div>
+
+      <form id="plan-formu">
+        <!-- fieldset, kayıt sürerken bütün alanları birlikte kapatmayı sağlar -->
+        <fieldset id="plan-alanlari">
+          <legend id="plan-adi">Yeni plan</legend>
+
+          <label for="donem-secimi">Dönem</label>
+          <select id="donem-secimi"></select>
+
+          <div class="satir">
+            <div class="alan">
+              <label for="ders-secimi">Eklenecek ders</label>
+              <select id="ders-secimi"></select>
+            </div>
+            <button type="button" id="ders-ekle">Ekle</button>
+          </div>
+
+          <h3>Plandaki dersler</h3>
+          <ul id="plan-dersleri" class="ders-listesi"></ul>
+
+          <div id="akts" class="akts">
+            <p><strong id="akts-yazi"></strong> <span id="akts-sonuc"></span></p>
+            <div id="akts-cubugu" class="cubuk" aria-hidden="true"></div>
+          </div>
+          <ul id="bulgular" class="bulgular" aria-live="polite"></ul>
+
+          <label for="plan-durumu">Plan durumu</label>
+          <select id="plan-durumu">
+            <option value="taslak">Taslak</option>
+            <option value="onaylandi">Onaylandı</option>
+          </select>
+
+          <div class="dugmeler">
+            <button type="submit" class="ana">Planı kaydet</button>
+            <button type="button" id="plan-sil" class="tehlike">Planı sil</button>
+          </div>
+        </fieldset>
+      </form>
+      <div id="plan-mesaj" class="mesaj" role="status" hidden></div>
+    </section>
+  </main>
+
+  <script src="ayarlar.js"></script>
+  <script src="ortak.js"></script>
+  <script src="profil.js"></script>
+  <script src="akademik-durum.js"></script>
+  <script src="plan.js"></script>
+  <script src="uygulama.js"></script>
+</body>
+</html>
