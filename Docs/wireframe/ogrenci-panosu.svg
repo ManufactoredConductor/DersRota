@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" font-family="Segoe UI, Arial, sans-serif" role="img" aria-label="Öğrenci panosu wireframe">
+<title>Öğrenci panosu wireframe</title>
+<rect width="1200" height="850" fill="#fff"/>
+<text x="20" y="28" font-size="16" font-weight="700" fill="#1b2a28" text-anchor="start">Masaüstü</text>
+<rect x="20" y="40" width="800" height="480" rx="10" fill="#f3f5f4" stroke="#4a5a55"/>
+<rect x="20" y="40" width="800" height="44" rx="10" fill="#dfe5e2" stroke="#4a5a55"/>
+<text x="36" y="68" font-size="16" font-weight="700" fill="#1b2a28" text-anchor="start">DersRota</text>
+<text x="804" y="68" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="end">Öğrenci: ogrenci_a ▾</text>
+<text x="860" y="28" font-size="16" font-weight="700" fill="#1b2a28" text-anchor="start">Mobil</text>
+<rect x="860" y="40" width="320" height="790" rx="10" fill="#f3f5f4" stroke="#4a5a55"/>
+<rect x="860" y="40" width="320" height="44" rx="10" fill="#dfe5e2" stroke="#4a5a55"/>
+<text x="876" y="68" font-size="16" font-weight="700" fill="#1b2a28" text-anchor="start">DersRota</text>
+<text x="1164" y="68" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="end">ogrenci_a ▾</text>
+<rect x="36" y="100" width="280" height="262" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="50" y="126" font-size="16" font-weight="700" fill="#1b2a28" text-anchor="start">Profil</text>
+<text x="50" y="150" font-size="13" font-weight="700" fill="#1b2a28" text-anchor="start">Takma ad</text>
+<rect x="50" y="156" width="252" height="34" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="60" y="178" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">ogrenci_a</text>
+<text x="50" y="210" font-size="13" font-weight="700" fill="#1b2a28" text-anchor="start">Akademik hedef</text>
+<rect x="50" y="216" width="252" height="34" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="60" y="238" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">Veri bilimi</text>
+<text x="50" y="270" font-size="13" font-weight="700" fill="#1b2a28" text-anchor="start">Seviye</text>
+<rect x="50" y="276" width="252" height="34" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="60" y="298" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">2. sınıf</text>
+<text x="282" y="298" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">▾</text>
+<rect x="50" y="320" width="130" height="34" rx="4" fill="#4a5a55" stroke="#4a5a55"/>
+<text x="115.0" y="342" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Profili kaydet</text>
+<rect x="332" y="100" width="228" height="152" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="346" y="126" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">Tamamlanan</text>
+<text x="346" y="156" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL101</text>
+<text x="418" y="156" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">BA</text>
+<line x1="346" y1="167" x2="546" y2="167" stroke="#cdd6d2"/>
+<text x="346" y="190" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL102</text>
+<text x="418" y="190" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">AA</text>
+<line x1="346" y1="201" x2="546" y2="201" stroke="#cdd6d2"/>
+<text x="346" y="224" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">MAT101</text>
+<text x="418" y="224" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">BB</text>
+<line x1="346" y1="235" x2="546" y2="235" stroke="#cdd6d2"/>
+<rect x="576" y="100" width="228" height="118" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="590" y="126" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">Devam eden</text>
+<text x="590" y="156" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL201</text>
+<text x="662" y="156" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">2026 Güz</text>
+<line x1="590" y1="167" x2="790" y2="167" stroke="#cdd6d2"/>
+<text x="590" y="190" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">IST201</text>
+<text x="662" y="190" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">2026 Güz</text>
+<line x1="590" y1="201" x2="790" y2="201" stroke="#cdd6d2"/>
+<rect x="332" y="268" width="228" height="84" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="346" y="294" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">Başarısız</text>
+<text x="346" y="324" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">Yok</text>
+<text x="418" y="324" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start"></text>
+<line x1="346" y1="335" x2="546" y2="335" stroke="#cdd6d2"/>
+<rect x="576" y="268" width="228" height="118" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="590" y="294" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">Planlanan</text>
+<text x="590" y="324" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL203</text>
+<text x="662" y="324" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">2026 Bahar</text>
+<line x1="590" y1="335" x2="790" y2="335" stroke="#cdd6d2"/>
+<text x="590" y="358" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL204</text>
+<text x="662" y="358" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">2026 Bahar</text>
+<line x1="590" y1="369" x2="790" y2="369" stroke="#cdd6d2"/>
+<rect x="332" y="404" width="200" height="34" rx="4" fill="#4a5a55" stroke="#4a5a55"/>
+<text x="432.0" y="426" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Dönem planına git</text>
+<rect x="36" y="454" width="768" height="44" rx="4" fill="#fff" stroke="#8a9691" stroke-dasharray="6 4"/>
+<text x="50" y="481" font-size="13" font-weight="400" fill="#1b2a28" text-anchor="start">Not: Kurallar örnektir. Gerçek ad veya öğrenci numarası yazılmaz.</text>
+<rect x="876" y="100" width="288" height="262" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="890" y="126" font-size="16" font-weight="700" fill="#1b2a28" text-anchor="start">Profil</text>
+<text x="890" y="150" font-size="13" font-weight="700" fill="#1b2a28" text-anchor="start">Takma ad</text>
+<rect x="890" y="156" width="260" height="34" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="900" y="178" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">ogrenci_a</text>
+<text x="890" y="210" font-size="13" font-weight="700" fill="#1b2a28" text-anchor="start">Akademik hedef</text>
+<rect x="890" y="216" width="260" height="34" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="900" y="238" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">Veri bilimi</text>
+<text x="890" y="270" font-size="13" font-weight="700" fill="#1b2a28" text-anchor="start">Seviye</text>
+<rect x="890" y="276" width="260" height="34" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="900" y="298" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">2. sınıf</text>
+<text x="1130" y="298" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">▾</text>
+<rect x="890" y="320" width="130" height="34" rx="4" fill="#4a5a55" stroke="#4a5a55"/>
+<text x="955.0" y="342" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Profili kaydet</text>
+<rect x="876" y="376" width="288" height="152" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="890" y="402" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">Tamamlanan</text>
+<text x="890" y="432" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL101</text>
+<text x="962" y="432" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">BA</text>
+<line x1="890" y1="443" x2="1150" y2="443" stroke="#cdd6d2"/>
+<text x="890" y="466" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL102</text>
+<text x="962" y="466" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">AA</text>
+<line x1="890" y1="477" x2="1150" y2="477" stroke="#cdd6d2"/>
+<text x="890" y="500" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">MAT101</text>
+<text x="962" y="500" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">BB</text>
+<line x1="890" y1="511" x2="1150" y2="511" stroke="#cdd6d2"/>
+<rect x="876" y="542" width="288" height="84" rx="4" fill="#fff" stroke="#8a9691"/>
+<text x="890" y="568" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">Devam eden</text>
+<text x="890" y="598" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL201</text>
+<text x="962" y="598" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">2026 Güz</text>
+<line x1="890" y1="609" x2="1150" y2="609" stroke="#cdd6d2"/>
+<text x="1020" y="650" font-size="12" font-weight="400" fill="#56655f" text-anchor="middle">Başarısız ve Planlanan aşağıda sürer</text>
+<rect x="876" y="770" width="288" height="34" rx="4" fill="#4a5a55" stroke="#4a5a55"/>
+<text x="1020.0" y="792" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Dönem planına git</text>
+</svg>

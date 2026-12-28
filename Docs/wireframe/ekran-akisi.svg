@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" font-family="Segoe UI, Arial, sans-serif" role="img" aria-label="Ekran akışı">
+<title>Ekran akışı</title>
+<rect width="1000" height="430" fill="#fff"/>
+<defs><marker id="o" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8z" fill="#4a5a55"/></marker></defs>
+<rect x="30" y="60" width="200" height="64" rx="8" fill="#fff" stroke="#4a5a55"/>
+<text x="130" y="88" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="middle">Öğrenci seçimi</text>
+<text x="130" y="108" font-size="12" font-weight="400" fill="#56655f" text-anchor="middle">veya yeni profil</text>
+<rect x="400" y="60" width="200" height="64" rx="8" fill="#fff" stroke="#4a5a55"/>
+<text x="500" y="88" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="middle">Öğrenci panosu</text>
+<text x="500" y="108" font-size="12" font-weight="400" fill="#56655f" text-anchor="middle">profil ve akademik durum</text>
+<rect x="400" y="220" width="200" height="64" rx="8" fill="#fff" stroke="#4a5a55"/>
+<text x="500" y="248" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="middle">Dönem planı</text>
+<text x="500" y="268" font-size="12" font-weight="400" fill="#56655f" text-anchor="middle">ders seçimi ve denetim</text>
+<rect x="770" y="220" width="200" height="64" rx="8" fill="#fff" stroke="#4a5a55"/>
+<text x="870" y="248" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="middle">AI önerisi</text>
+<text x="870" y="268" font-size="12" font-weight="400" fill="#56655f" text-anchor="middle">tavsiye, 3. hafta</text>
+<rect x="30" y="320" width="200" height="64" rx="8" fill="#fff" stroke="#4a5a55"/>
+<text x="130" y="348" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="middle">Danışman</text>
+<text x="130" y="368" font-size="12" font-weight="400" fill="#56655f" text-anchor="middle">okuma, MVP sonrası</text>
+<path d="M230 92H400" fill="none" stroke="#4a5a55" stroke-width="2" marker-end="url(#o)"/>
+<text x="315" y="84" font-size="12" font-weight="400" fill="#1b2a28" text-anchor="middle">öğrenci seçilir</text>
+<path d="M130 124V320" fill="none" stroke="#4a5a55" stroke-width="2" marker-end="url(#o)"/>
+<text x="195" y="240" font-size="12" font-weight="400" fill="#1b2a28" text-anchor="middle">danışman görünümü</text>
+<path d="M500 124V220" fill="none" stroke="#4a5a55" stroke-width="2" marker-end="url(#o)"/>
+<text x="535" y="176" font-size="12" font-weight="400" fill="#1b2a28" text-anchor="middle">plan yap</text>
+<path d="M600 240H770" fill="none" stroke="#4a5a55" stroke-width="2" marker-end="url(#o)"/>
+<text x="685" y="232" font-size="12" font-weight="400" fill="#1b2a28" text-anchor="middle">öneri iste</text>
+<path d="M770 268H600" fill="none" stroke="#4a5a55" stroke-width="2" marker-end="url(#o)"/>
+<text x="685" y="286" font-size="12" font-weight="400" fill="#1b2a28" text-anchor="middle">kabul, düzenle, ret</text>
+<path d="M460 284V350H400" fill="none" stroke="#4a5a55" stroke-width="2" marker-end="url(#o)"/>
+<rect x="270" y="330" width="130" height="40" rx="4" fill="#e2f2ea" stroke="#0b5d57"/>
+<text x="335" y="355" font-size="13" font-weight="400" fill="#0b5d57" text-anchor="middle">Kaydet: plan kalır</text>
+<path d="M560 284V350H620" fill="none" stroke="#4a5a55" stroke-width="2" marker-end="url(#o)"/>
+<rect x="620" y="330" width="200" height="40" rx="4" fill="#fcebe8" stroke="#a3271b"/>
+<text x="720" y="355" font-size="13" font-weight="400" fill="#a3271b" text-anchor="middle">İhlal: düzelt, yeniden dene</text>
+<path d="M870 284V400H500V284" fill="none" stroke="#4a5a55" stroke-width="2" marker-end="url(#o)"/>
+<text x="700" y="418" font-size="12" font-weight="400" fill="#1b2a28" text-anchor="middle">AI çalışmazsa elle planlamaya dönülür</text>
+</svg>

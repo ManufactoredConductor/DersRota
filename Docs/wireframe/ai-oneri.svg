@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" font-family="Segoe UI, Arial, sans-serif" role="img" aria-label="AI öneri ekranı wireframe">
+<title>AI öneri ekranı wireframe</title>
+<rect width="1200" height="850" fill="#fff"/>
+<text x="20" y="28" font-size="16" font-weight="700" fill="#1b2a28" text-anchor="start">Masaüstü</text>
+<rect x="20" y="40" width="800" height="665" rx="10" fill="#f3f5f4" stroke="#4a5a55"/>
+<rect x="20" y="40" width="800" height="44" rx="10" fill="#dfe5e2" stroke="#4a5a55"/>
+<text x="36" y="68" font-size="16" font-weight="700" fill="#1b2a28" text-anchor="start">DersRota</text>
+<text x="804" y="68" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="end">Öğrenci: ogrenci_a ▾</text>
+<text x="860" y="28" font-size="16" font-weight="700" fill="#1b2a28" text-anchor="start">Mobil</text>
+<rect x="860" y="40" width="320" height="790" rx="10" fill="#f3f5f4" stroke="#4a5a55"/>
+<rect x="860" y="40" width="320" height="44" rx="10" fill="#dfe5e2" stroke="#4a5a55"/>
+<text x="876" y="68" font-size="16" font-weight="700" fill="#1b2a28" text-anchor="start">DersRota</text>
+<text x="1164" y="68" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="end">ogrenci_a ▾</text>
+<text x="36" y="122" font-size="18" font-weight="700" fill="#1b2a28" text-anchor="start">Ders önerileri</text>
+<text x="36" y="144" font-size="13" font-weight="400" fill="#56655f" text-anchor="start">Tavsiyedir, resmî danışmanlık kararı değildir.</text>
+<text x="36" y="172" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">Hedef: Veri bilimi</text>
+<rect x="36" y="186" width="376.0" height="208" rx="4" fill="#fff" stroke="#8a9691"/>
+<rect x="50" y="198" width="74" height="24" rx="4" fill="#e8eeec" stroke="#4a5a55"/>
+<text x="87" y="215" font-size="12" font-weight="700" fill="#1b2a28" text-anchor="middle">TAVSİYE</text>
+<text x="136" y="216" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">BIL203</text>
+<text x="50" y="244" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">Veri Tabanı Sistemleri</text>
+<text x="50" y="266" font-size="13" font-weight="400" fill="#1b2a28" text-anchor="start">Gerekçe: veri bilimi için temel beceri</text>
+<text x="50" y="287" font-size="13" font-weight="400" fill="#1b2a28" text-anchor="start">Kullanılan: hedef, BIL102</text>
+<rect x="46" y="298" width="356.0" height="40" rx="4" fill="#e2f2ea" stroke="#0b5d57"/>
+<text x="56" y="323" font-size="13" font-weight="700" fill="#0b5d57" text-anchor="start">Kural denetimi: uygun</text>
+<rect x="50" y="348" width="110.66666666666667" height="34" rx="4" fill="#4a5a55" stroke="#4a5a55"/>
+<text x="105.33333333333334" y="370" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Kabul</text>
+<rect x="168.66666666666669" y="348" width="110.66666666666667" height="34" rx="4" fill="#fff" stroke="#4a5a55"/>
+<text x="224.00000000000003" y="370" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="middle">Düzenle</text>
+<rect x="287.33333333333337" y="348" width="110.66666666666667" height="34" rx="4" fill="#fff" stroke="#4a5a55"/>
+<text x="342.6666666666667" y="370" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="middle">Reddet</text>
+<rect x="428.0" y="186" width="376.0" height="208" rx="4" fill="#fff" stroke="#8a9691"/>
+<rect x="442.0" y="198" width="74" height="24" rx="4" fill="#e8eeec" stroke="#4a5a55"/>
+<text x="479.0" y="215" font-size="12" font-weight="700" fill="#1b2a28" text-anchor="middle">TAVSİYE</text>
+<text x="528.0" y="216" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">BIL301</text>
+<text x="442.0" y="244" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">Yapay Zekâya Giriş</text>
+<text x="442.0" y="266" font-size="13" font-weight="400" fill="#1b2a28" text-anchor="start">Gerekçe: hedefle doğrudan ilgili</text>
+<text x="442.0" y="287" font-size="13" font-weight="400" fill="#1b2a28" text-anchor="start">Kullanılan: hedef, BIL102</text>
+<rect x="438.0" y="298" width="356.0" height="40" rx="4" fill="#fcebe8" stroke="#a3271b"/>
+<text x="448.0" y="315" font-size="13" font-weight="700" fill="#a3271b" text-anchor="start">Kural ihlali: BIL201 ve IST201</text>
+<text x="448.0" y="331" font-size="13" font-weight="400" fill="#a3271b" text-anchor="start">hâlâ devam ediyor.</text>
+<rect x="442.0" y="348" width="110.66666666666667" height="34" rx="4" fill="#eee" stroke="#bbb"/>
+<text x="497.3333333333333" y="370" font-size="14" font-weight="400" fill="#999" text-anchor="middle">Kabul</text>
+<rect x="560.6666666666666" y="348" width="110.66666666666667" height="34" rx="4" fill="#fff" stroke="#4a5a55"/>
+<text x="616.0" y="370" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="middle">Düzenle</text>
+<rect x="679.3333333333334" y="348" width="110.66666666666667" height="34" rx="4" fill="#fff" stroke="#4a5a55"/>
+<text x="734.6666666666667" y="370" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="middle">Reddet</text>
+<text x="36" y="430" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">Öneri geçmişi</text>
+<text x="36" y="460" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL203</text>
+<text x="108" y="460" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">Kabul edildi · 1 Aralık 2026</text>
+<line x1="36" y1="471" x2="804" y2="471" stroke="#cdd6d2"/>
+<text x="36" y="494" font-size="14" font-weight="700" fill="#1b2a28" text-anchor="start">BIL204</text>
+<text x="108" y="494" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">Reddedildi · 1 Aralık 2026</text>
+<line x1="36" y1="505" x2="804" y2="505" stroke="#cdd6d2"/>
+<text x="36" y="552" font-size="12" font-weight="400" fill="#56655f" text-anchor="start">Hata durumu (önerilerin yerine çıkar)</text>
+<rect x="36" y="562" width="768" height="76" rx="4" fill="#fff3d9" stroke="#7a4b00"/>
+<text x="50" y="588" font-size="15" font-weight="700" fill="#7a4b00" text-anchor="start">AI çalışmıyor</text>
+<text x="50" y="612" font-size="14" font-weight="400" fill="#7a4b00" text-anchor="start">Öneri şu anda alınamıyor. Planınızı elle hazırlamaya devam edebilirsiniz.</text>
+<rect x="36" y="652" width="160" height="34" rx="4" fill="#fff" stroke="#4a5a55"/>
+<text x="116.0" y="674" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="middle">Plana dön</text>
+<text x="876" y="122" font-size="18" font-weight="700" fill="#1b2a28" text-anchor="start">Ders önerileri</text>
+<text x="876" y="144" font-size="13" font-weight="400" fill="#56655f" text-anchor="start">Tavsiyedir, resmî danışmanlık kararı değildir.</text>
+<text x="876" y="172" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="start">Hedef: Veri bilimi</text>
+<rect x="876" y="186" width="288" height="208" rx="4" fill="#fff" stroke="#8a9691"/>
+<rect x="890" y="198" width="74" height="24" rx="4" fill="#e8eeec" stroke="#4a5a55"/>
+<text x="927" y="215" font-size="12" font-weight="700" fill="#1b2a28" text-anchor="middle">TAVSİYE</text>
+<text x="976" y="216" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">BIL203</text>
+<text x="890" y="244" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">Veri Tabanı Sistemleri</text>
+<text x="890" y="266" font-size="13" font-weight="400" fill="#1b2a28" text-anchor="start">Gerekçe: veri bilimine temel</text>
+<text x="890" y="287" font-size="13" font-weight="400" fill="#1b2a28" text-anchor="start">Kullanılan: hedef, BIL102</text>
+<rect x="886" y="298" width="268" height="40" rx="4" fill="#e2f2ea" stroke="#0b5d57"/>
+<text x="896" y="323" font-size="13" font-weight="700" fill="#0b5d57" text-anchor="start">Kural denetimi: uygun</text>
+<rect x="890" y="348" width="81.33333333333333" height="34" rx="4" fill="#4a5a55" stroke="#4a5a55"/>
+<text x="930.6666666666666" y="370" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Kabul</text>
+<rect x="979.3333333333334" y="348" width="81.33333333333333" height="34" rx="4" fill="#fff" stroke="#4a5a55"/>
+<text x="1020.0" y="370" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="middle">Düzenle</text>
+<rect x="1068.6666666666667" y="348" width="81.33333333333333" height="34" rx="4" fill="#fff" stroke="#4a5a55"/>
+<text x="1109.3333333333335" y="370" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="middle">Reddet</text>
+<rect x="876" y="406" width="288" height="208" rx="4" fill="#fff" stroke="#8a9691"/>
+<rect x="890" y="418" width="74" height="24" rx="4" fill="#e8eeec" stroke="#4a5a55"/>
+<text x="927" y="435" font-size="12" font-weight="700" fill="#1b2a28" text-anchor="middle">TAVSİYE</text>
+<text x="976" y="436" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">BIL301</text>
+<text x="890" y="464" font-size="15" font-weight="700" fill="#1b2a28" text-anchor="start">Yapay Zekâya Giriş</text>
+<text x="890" y="486" font-size="13" font-weight="400" fill="#1b2a28" text-anchor="start">Gerekçe: hedefle ilgili</text>
+<text x="890" y="507" font-size="13" font-weight="400" fill="#1b2a28" text-anchor="start">Kullanılan: hedef, BIL102</text>
+<rect x="886" y="518" width="268" height="40" rx="4" fill="#fcebe8" stroke="#a3271b"/>
+<text x="896" y="535" font-size="13" font-weight="700" fill="#a3271b" text-anchor="start">Kural ihlali: BIL201 ve IST201</text>
+<text x="896" y="551" font-size="13" font-weight="400" fill="#a3271b" text-anchor="start">hâlâ devam ediyor.</text>
+<rect x="890" y="568" width="81.33333333333333" height="34" rx="4" fill="#eee" stroke="#bbb"/>
+<text x="930.6666666666666" y="590" font-size="14" font-weight="400" fill="#999" text-anchor="middle">Kabul</text>
+<rect x="979.3333333333334" y="568" width="81.33333333333333" height="34" rx="4" fill="#fff" stroke="#4a5a55"/>
+<text x="1020.0" y="590" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="middle">Düzenle</text>
+<rect x="1068.6666666666667" y="568" width="81.33333333333333" height="34" rx="4" fill="#fff" stroke="#4a5a55"/>
+<text x="1109.3333333333335" y="590" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="middle">Reddet</text>
+<text x="876" y="644" font-size="12" font-weight="400" fill="#56655f" text-anchor="start">Hata durumu (önerilerin yerine çıkar)</text>
+<rect x="876" y="654" width="288" height="110" rx="4" fill="#fff3d9" stroke="#7a4b00"/>
+<text x="890" y="680" font-size="15" font-weight="700" fill="#7a4b00" text-anchor="start">AI çalışmıyor</text>
+<text x="890" y="704" font-size="14" font-weight="400" fill="#7a4b00" text-anchor="start">Öneri şu anda alınamıyor. Planınızı</text>
+<text x="890" y="724" font-size="14" font-weight="400" fill="#7a4b00" text-anchor="start">elle hazırlamaya devam edebilirsiniz.</text>
+<rect x="876" y="776" width="288" height="34" rx="4" fill="#fff" stroke="#4a5a55"/>
+<text x="1020.0" y="798" font-size="14" font-weight="400" fill="#1b2a28" text-anchor="middle">Plana dön</text>
+</svg>
