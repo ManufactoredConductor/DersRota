@@ -6,6 +6,8 @@
 |---|---|
 | `schema.sql` | Tablolar, anahtarlar ve bütünlük kısıtları (ilk migration, sürüm 1) |
 | `seed.sql` | Sentetik örnek veri |
+| `migration_002.sql` | `AI_OneriDers` tablosunu ekler (ikinci migration, sürüm 2) |
+| `guncelle.py` | Var olan veritabanını veri silmeden sürüm 2'ye geçirir |
 | `init_db.py` | Veritabanını kurar, örnek veriyi yükler ve ilişkileri doğrular |
 
 ## Kurulum
@@ -18,6 +20,16 @@ python db/init_db.py
 
 Komut `db/db.sqlite3` dosyasını oluşturur ve kontrol sonuçlarını yazdırır. Var olan veritabanını silip baştan kurmak için `python db/init_db.py --sifirla` kullanılır. `db.sqlite3` üretilen bir dosyadır; `.gitignore` içindedir ve repoya yüklenmez.
 
+## Var olan veritabanını güncelleme
+
+İkinci haftada kurulmuş bir `db.sqlite3` varsa silmeye gerek yoktur. Önce API'yi durdurun, sonra:
+
+```
+python db/guncelle.py
+```
+
+Komut yalnızca yeni tabloyu ekler, kayıtlı veriler kalır. İkinci kez çalıştırılırsa bir şey değiştirmez. Yeni kurulumda gerekmez, `init_db.py` iki dosyayı da uygular.
+
 ## Örnek veri
 
 Öğrenciler yalnızca takma adla tutulur. Dersler, AKTS değerleri, notlar ve sınırlar varsayımsaldır.
@@ -29,7 +41,7 @@ Komut `db/db.sqlite3` dosyasını oluşturur ve kontrol sonuçlarını yazdırı
 | `ogrenci_c` | 31 AKTS'lik plan, sınır 30, **bilerek hatalı** (AC-03); BIL102'yi ikinci alışında geçmiştir |
 | `ogrenci_d` | Hedefi, kaydı ve planı olmayan boş profil |
 
-`AI_Oneri` satırları elle yazılmış örneklerdir, gerçek model çıktısı değildir.
+`AI_Oneri` satırları elle yazılmış örneklerdir, gerçek model çıktısı değildir. `AI_OneriDers` satırları yoktur, bu yüzden kabul edilemezler.
 
 ## Geliştiriciler için notlar
 
