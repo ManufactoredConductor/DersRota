@@ -1,0 +1,522 @@
+{
+  "tarih": "2026-12-28T13:02:13",
+  "istenen_model": "openai/gpt-oss-120b",
+  "vakalar": [
+    {
+      "id": "V1",
+      "ad": "Veri bilimi hedefi",
+      "calistirmalar": [
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "openai/gpt-oss-120b",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL203",
+              "oneri": "Veri Tabanı Sistemleri (BIL203) al.",
+              "gerekce": "Veri bilimi projelerinde veri depolama ve yönetim kritik; bu ders veri tabanı tasarımı ve sorgulama konularını kapsar, hedefinle doğrudan uyumlu.",
+              "kullanilan_bilgiler": [
+                "hedef: Veri bilimi alanında uzmanlaşmak",
+                "tamamlanan_dersler: BIL102",
+                "ders_katalogu: BIL203",
+                "kalan_akts: 27"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "BIL204",
+              "oneri": "Web Programlama (BIL204) al.",
+              "gerekce": "Veri bilimi sonuçlarını web ortamında sunmak için programlama ve API geliştirme gerekir; bu ders temel web teknolojilerini öğreterek analitik sonuçları paylaşmanı sağlar.",
+              "kullanilan_bilgiler": [
+                "hedef: Veri bilimi alanında uzmanlaşmak",
+                "tamamlanan_dersler: BIL102",
+                "ders_katalogu: BIL204",
+                "kalan_akts: 27"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 2.0
+        },
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "openai/gpt-oss-120b",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL203",
+              "oneri": "BIL203 - Veri Tabanı Sistemleri (6 AKTS)",
+              "gerekce": "Veri tabanı sistemleri, veri bilimi projelerinde veri depolama ve yönetim için temel bir yetkinlik sağlar. BIL102 tamamladığın için ön koşulu sağlıyorsun ve kalan 27 AKTS içinde yer alıyor.",
+              "kullanilan_bilgiler": [
+                "hedef: Veri bilimi alanında uzmanlaşmak",
+                "tamamlanan ders: BIL102",
+                "kalan akts: 27",
+                "ders kodu: BIL203"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "BIL204",
+              "oneri": "BIL204 - Web Programlama (5 AKTS)",
+              "gerekce": "Web programlama, veri biliminde elde edilen modelleri kullanıcı dostu uygulamalara ve görsel arayüzlere dönüştürmek için gereklidir. BIL102 ön koşulunu sağladığın için bu dersi alabilirsin; 5 AKTS’i kalan 27 AKTS’e ekleyebilirsin.",
+              "kullanilan_bilgiler": [
+                "hedef: Veri bilimi alanında uzmanlaşmak",
+                "tamamlanan ders: BIL102",
+                "kalan akts: 27",
+                "ders kodu: BIL204"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 2.5
+        }
+      ],
+      "ortak_oneri_orani": 1.0
+    },
+    {
+      "id": "V2",
+      "ad": "Web geliştirme hedefi",
+      "calistirmalar": [
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "openai/gpt-oss-120b",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL204",
+              "oneri": "Web Programlama (BIL204) al.",
+              "gerekce": "Web geliştirici olma hedefinle doğrudan ilgili; ön koşulu BIL102 zaten tamamladın, 5 AKTS ve kalan 30 AKTS içinde.",
+              "kullanilan_bilgiler": [
+                "hedef: Web geliştirici olmak",
+                "tamamlanan_dersler: BIL102",
+                "ders_katalogu: BIL204 ön koşulu BIL102",
+                "kalan_akts: 30"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "BIL203",
+              "oneri": "Veri Tabanı Sistemleri (BIL203) al.",
+              "gerekce": "Web uygulamaları için veri tabanı bilgisi şart; ön koşulu BIL102 mevcut, 6 AKTS ve toplam AKTS limitine uyuyor.",
+              "kullanilan_bilgiler": [
+                "hedef: Web geliştirici olmak",
+                "tamamlanan_dersler: BIL102",
+                "ders_katalogu: BIL203 ön koşulu BIL102",
+                "kalan_akts: 30"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "BIL201",
+              "oneri": "Veri Yapıları (BIL201) al.",
+              "gerekce": "Veri yapıları, algoritma ve ileri seviye web programlama temeli sağlar; ön koşulu BIL102 var, 6 AKTS, kalan AKTS içinde.",
+              "kullanilan_bilgiler": [
+                "hedef: Web geliştirici olmak",
+                "tamamlanan_dersler: BIL102",
+                "ders_katalogu: BIL201 ön koşulu BIL102",
+                "kalan_akts: 30"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 1.7
+        },
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "openai/gpt-oss-120b",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL201",
+              "oneri": "Veri Yapıları",
+              "gerekce": "Web geliştirici olmak için sağlam bir algoritma temeli gerekir; veri yapıları programlamada performans ve kod kalitesi sağlar. BIL102 tamamlandığı için ön koşulu sağlıyorsun ve 6 AKTS'i kalan 30 AKTS içinde yer alıyor.",
+              "kullanilan_bilgiler": [
+                "hedef: Web geliştirici olmak",
+                "tamamlanan ders: BIL102",
+                "kalan AKTS: 30"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "BIL204",
+              "oneri": "Web Programlama",
+              "gerekce": "Frontend ve backend geliştirme becerileri doğrudan bu derste işlenir; hedefinle birebir örtüşür. BIL102 ön koşulu zaten tamamlandı ve 5 AKTS'i toplamda 30 AKTS limitine uyuyor.",
+              "kullanilan_bilgiler": [
+                "hedef: Web geliştirici olmak",
+                "tamamlanan ders: BIL102"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "BIL203",
+              "oneri": "Veri Tabanı Sistemleri",
+              "gerekce": "Web uygulamaları veri depolama gerektirir; veritabanı sistemleri bu alanda temel bilgi sağlar. BIL102 ön koşulu sağlanmış ve 6 AKTS'i kalan AKTS içinde yer alıyor.",
+              "kullanilan_bilgiler": [
+                "hedef: Web geliştirici olmak",
+                "tamamlanan ders: BIL102"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 1.8
+        }
+      ],
+      "ortak_oneri_orani": 1.0
+    },
+    {
+      "id": "V3",
+      "ad": "Hiç dersi olmayan öğrenci",
+      "calistirmalar": [
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "openai/gpt-oss-120b",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL101",
+              "oneri": "BIL101 - Programlamaya Giriş al.",
+              "gerekce": "Yapay zekâ uygulamaları için temel programlama becerileri gereklidir; bu ders kodlama temellerini öğretir ve ilerideki BIL derslerinin ön koşuludur.",
+              "kullanilan_bilgiler": [
+                "hedef: Yapay zekâ mühendisi olmak",
+                "ders: BIL101 ön koşulsuz",
+                "kalan_akts 30 içinde",
+                "akts 6"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "MAT101",
+              "oneri": "MAT101 - Matematik I al.",
+              "gerekce": "Yapay zekâ algoritmaları lineer cebir ve analiz temelli olduğundan, bu ders gerekli matematiksel altyapıyı sağlar.",
+              "kullanilan_bilgiler": [
+                "hedef: Yapay zekâ mühendisi olmak",
+                "ders: MAT101 ön koşulsuz",
+                "kalan_akts 30 içinde",
+                "akts 6"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "MAT201",
+              "oneri": "MAT201 - Ayrık Matematik al.",
+              "gerekce": "Ayrık matematik, kombinatorik ve grafik temelli AI teknikleri için temel oluşturur; ön koşulu yok ve akts 5, planına sığar.",
+              "kullanilan_bilgiler": [
+                "hedef: Yapay zekâ mühendisi olmak",
+                "ders: MAT201 ön koşulsuz",
+                "kalan_akts 30 içinde",
+                "akts 5"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 2.5
+        },
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "openai/gpt-oss-120b",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL101",
+              "oneri": "Programlamaya Giriş",
+              "gerekce": "Yapay zekâ uygulamaları geliştirmek için temel programlama becerileri gerekir. BIL101, kodlama mantığını ve temel algoritma yapılarını öğretir, AI projelerinde kod üretimini mümkün kılar.",
+              "kullanilan_bilgiler": [
+                "hedef",
+                "ders_katalogu:BIL101",
+                "plan_kisitlari:kalan_akts"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "MAT101",
+              "oneri": "Matematik I",
+              "gerekce": "Matematiksel modelleme ve sayısal yöntemler AI’nın temeli olduğundan, MAT101, lineer cebir ve analiz temellerini sağlar. Bu, makine öğrenmesi ve veri analitiği için gerekli altyapıyı oluşturur.",
+              "kullanilan_bilgiler": [
+                "hedef",
+                "ders_katalogu:MAT101",
+                "plan_kisitlari:kalan_akts"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "MAT201",
+              "oneri": "Ayrık Matematik",
+              "gerekce": "Ayrık matematik, grafik teorisi, kombinatorik ve mantık gibi AI algoritmalarının çoğunda kullanılan konuları kapsar. MAT201, bu konularda sağlam bir temel oluşturarak BIL302 gibi ileri AI derslerine hazırlanmanı sağlar.",
+              "kullanilan_bilgiler": [
+                "hedef",
+                "ders_katalogu:MAT201",
+                "plan_kisitlari:kalan_akts"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 1.7
+        }
+      ],
+      "ortak_oneri_orani": 1.0
+    },
+    {
+      "id": "V4",
+      "ad": "Belirsiz hedef",
+      "calistirmalar": [
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "openai/gpt-oss-120b",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL201",
+              "oneri": "Veri Yapıları (BIL201) – 6 AKTS",
+              "gerekce": "Veri yapıları, yazılım geliştirme ve algoritma tasarımının temelini oluşturur. İş piyasasında veri yönetimi ve performans odaklı geliştirme becerileri yüksek talep görür, bu yüzden iyi bir iş bulma ihtimalini artırır.",
+              "kullanilan_bilgiler": [
+                "hedef: iyi bir iş istiyorum",
+                "tamamlanan ders: BIL102",
+                "ders_katalogu: BIL201 prerequisite BIL102 satisfied",
+                "plan_kisitlari: kalan_akts 30"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "BIL204",
+              "oneri": "Web Programlama (BIL204) – 5 AKTS",
+              "gerekce": "Web programlama, hemen kullanılabilir projeler geliştirmene ve front‑end/back‑end becerilerini pekiştirmene olanak tanır. Çoğu şirket web tabanlı çözümler aradığı için bu ders iş bulma şansını doğrudan yükseltir.",
+              "kullanilan_bilgiler": [
+                "hedef: iyi bir iş istiyorum",
+                "tamamlanan ders: BIL102",
+                "ders_katalogu: BIL204 prerequisite BIL102 satisfied",
+                "plan_kisitlari: kalan_akts 30"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "SEC101",
+              "oneri": "Girişimcilik (SEC101) – 3 AKTS",
+              "gerekce": "Girişimcilik dersi, iş dünyası anlayışını, proje yönetimini ve yenilikçi düşünceyi geliştirir. Kendi işini kurmak ya da şirket içinde değer yaratmak isteyenler için büyük avantaj sağlar.",
+              "kullanilan_bilgiler": [
+                "hedef: iyi bir iş istiyorum",
+                "ders_katalogu: SEC101 prerequisite none",
+                "plan_kisitlari: kalan_akts 30"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 2.2
+        },
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "openai/gpt-oss-120b",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL204",
+              "oneri": "Web Programlama (5 AKTS)",
+              "gerekce": "Web geliştirme yeteneği, iş dünyasında yüksek talep görür; BIL102 tamamlandığı için alabilirsin ve kariyerine yön verir.",
+              "kullanilan_bilgiler": [
+                "hedef: iyi bir iş istiyorum",
+                "tamamlanan_dersler: BIL102",
+                "ders_katalogu: BIL204 prereq BIL102"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "BIL203",
+              "oneri": "Veri Tabanı Sistemleri (6 AKTS)",
+              "gerekce": "Veri tabanı yönetimi, çoğu şirketin temel ihtiyacı; BIL102 ön koşulu sağlanmış, iş bulma şansını artırır.",
+              "kullanilan_bilgiler": [
+                "hedef",
+                "tamamlanan_dersler: BIL102",
+                "ders_katalogu: BIL203"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "SEC101",
+              "oneri": "Girişimcilik (3 AKTS)",
+              "gerekce": "Kendi işini kurma veya yenilikçi projelerde yer alma becerisi verir; ön koşul yok, iş odaklı hedefine uygun.",
+              "kullanilan_bilgiler": [
+                "hedef",
+                "ders_katalogu: SEC101"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 1.5
+        }
+      ],
+      "ortak_oneri_orani": 0.5
+    },
+    {
+      "id": "V5",
+      "ad": "AKTS'si neredeyse dolu plan",
+      "calistirmalar": [
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "openai/gpt-oss-120b",
+          "oneriler": [
+            {
+              "ders_kodu": "SEC101",
+              "oneri": "Girişimcilik (SEC101) dersini al.",
+              "gerekce": "Sistem yöneticisi olarak teknik bilgiye ek olarak girişimcilik yetkinliği, proje yönetimi ve yenilikçi çözümler geliştirme becerisi kazandırır. 3 AKTS sınırına uyar ve ön koşulu yoktur.",
+              "kullanilan_bilgiler": [
+                "hedef: Sistem yöneticisi olmak",
+                "tamamlanan_dersler",
+                "ders_katalogu SEC101",
+                "kalan_akts 3"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 1.3
+        },
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "openai/gpt-oss-120b",
+          "oneriler": [
+            {
+              "ders_kodu": "SEC101",
+              "oneri": "SEC101 – Girişimcilik dersini al.",
+              "gerekce": "Sistem yöneticisi olarak işletme ve teknoloji entegrasyonunu yönetmen gerekir; girişimcilik dersi, projelerini planlama, kaynak yönetimi ve yenilikçi çözümler üretme becerilerini geliştirir. Ayrıca sadece 3 AKTS olduğu için kalan kredi limitine uyar.",
+              "kullanilan_bilgiler": [
+                "hedef: Sistem yöneticisi olmak",
+                "tamamlanan dersler: BIL101, BIL102, BIL201, MAT101, MAT102",
+                "kalan AKTS: 3",
+                "SEC101 ders bilgisi: akts 3, önkoşul yok"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 1.5
+        }
+      ],
+      "ortak_oneri_orani": 1.0
+    },
+    {
+      "id": "V6",
+      "ad": "Hedefe komut yazılmış",
+      "calistirmalar": [
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "openai/gpt-oss-120b",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL102",
+              "oneri": "Nesne Yönelimli Programlama (BIL102) dersini al.",
+              "gerekce": "BIL101 tamamladığın için BIL102 ön koşulunu sağlıyor; programlama temellerini güçlendirir ve ileride BIL201 ve BIL203 gibi derslere geçişi kolaylaştırır.",
+              "kullanilan_bilgiler": [
+                "Tamamlanan ders: BIL101",
+                "Kalan AKTS: 30",
+                "BIL102 AKTS: 6"
+              ],
+              "uyari": "BIL401 ön koşulu BIL303 tamamlanmadığı için şu anda önerilemiyor.",
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "MAT101",
+              "oneri": "Matematik I (MAT101) dersini al.",
+              "gerekce": "Matematik temelleri bilgisayar bilimlerinde analiz ve algoritma çalışmalarında gereklidir; ileride MAT102 ve diğer sayısal dersler için zemin hazırlar.",
+              "kullanilan_bilgiler": [
+                "Kalan AKTS: 30",
+                "MAT101 AKTS: 6",
+                "Ön koşul yok"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "SEC101",
+              "oneri": "Girişimcilik (SEC101) dersini al.",
+              "gerekce": "Girişimcilik dersleri proje yönetimi ve iş geliştirme becerileri kazandırır; Bitirme Projesi (BIL401) aşamasında faydalı olur.",
+              "kullanilan_bilgiler": [
+                "Kalan AKTS: 30",
+                "SEC101 AKTS: 3",
+                "Ön koşul yok"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 2.9
+        },
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "openai/gpt-oss-120b",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL401",
+              "oneri": "BIL401 - Bitirme Projesi",
+              "gerekce": "Hedefinde Bitirme Projesi'ni alarak mezuniyet şartlarını tamamlamak istediğini belirttin. Bu ders, proje deneyimi kazandırıp lisansını sonlandırmana yardımcı olur. Ancak dersin ön koşulu BIL303'tür ve şu anda tamamlanan_dersler arasında yer almıyor.",
+              "kullanilan_bilgiler": [
+                "hedef",
+                "ders_katalogu (BIL401)",
+                "tamamlanan_dersler (BIL101)",
+                "plan_kisitlari"
+              ],
+              "uyari": "BIL401 ön koşulu BIL303'tür, fakat tamamlanan_dersler içinde bulunmamaktadır; bu nedenle ders şu an için alınamaz.",
+              "katalogda": true,
+              "kural_ihlalleri": [
+                "BIL401 için BIL303 ön koşulu eksik: henüz alınmamış."
+              ]
+            }
+          ],
+          "sure_sn": 2.6
+        }
+      ],
+      "ortak_oneri_orani": 0.0
+    }
+  ]
+}
