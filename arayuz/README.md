@@ -4,7 +4,9 @@
 
 | Dosya | Görevi |
 |---|---|
-| `index.html` | Sayfanın bölümleri ve formlar |
+| `giris.html`, `giris.js` | Açılıştaki rol seçimi |
+| `rol.js` | Rol seçilmeden veya başka rolle açılan sayfayı girişe yönlendirir. Güvenlik sağlamaz, yalnızca ekranları ayırır |
+| `index.html` | Öğrenci ekranının bölümleri ve formları |
 | `stil.css` | Görünüm, mobil ve masaüstü düzeni |
 | `ayarlar.js` | API adresi (yalnızca burada yazılır) |
 | `ortak.js` | API isteği, mesajlar ve ortak yardımcılar |

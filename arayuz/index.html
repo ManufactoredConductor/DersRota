@@ -1,22 +1,22 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-rol="ogrenci">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DersRota</title>
   <link rel="icon" href="logo.svg">
   <link rel="stylesheet" href="stil.css">
+  <script src="rol.js"></script>
 </head>
 <body>
   <header class="ust">
     <h1><img src="logo.svg" alt="" width="36" height="36">DersRota</h1>
-    <nav class="sekmeler" aria-label="Görünümler">
-      <a href="index.html" data-ogrenci aria-current="page">Öğrenci</a>
-      <a href="danisman.html" data-ogrenci>Danışman</a>
-      <a href="yonetim.html">Yönetim</a>
-    </nav>
+    <div class="rol">
+      <span class="rol-adi">Öğrenci</span>
+      <a href="giris.html" data-ogrenci>Rol değiştir</a>
+    </div>
     <div class="ogrenci-sec">
-      <label for="ogrenci-secimi">Öğrenci</label>
+      <label for="ogrenci-secimi">Seçili öğrenci</label>
       <select id="ogrenci-secimi"></select>
       <button type="button" id="yeni-profil">Yeni profil</button>
     </div>
@@ -32,13 +32,16 @@
 
   <main id="icerik" hidden>
     <div id="secim-yok" class="karsilama">
-      <h2>Dönemini planla, kuralları sistem denetlesin</h2>
-      <p>Bir öğrenci seçin veya üstten yeni profil oluşturun.</p>
+      <h2>Bir öğrenci seç</h2>
+      <p>Planını hazırlamak için karta tıkla. Yeni öğrenci için sağ üstteki “Yeni profil” düğmesini kullan.</p>
       <div id="ogrenci-kartlari" class="ogrenci-kartlari"></div>
     </div>
 
     <section id="profil" aria-labelledby="profil-baslik" hidden>
       <h2 id="profil-baslik">Profil</h2>
+      <p id="profil-ozet" class="profil-ozet"></p>
+      <details id="profil-detay" class="grup">
+      <summary>Profili düzenle</summary>
       <form id="profil-formu">
         <label for="takma-ad">Takma ad</label>
         <input id="takma-ad" maxlength="50" required autocomplete="off" aria-describedby="takma-ad-not">
@@ -58,20 +61,29 @@
 
         <button type="submit" id="profil-kaydet" class="ana">Profili kaydet</button>
       </form>
+      </details>
       <div id="profil-mesaj" class="mesaj" role="status" hidden></div>
     </section>
 
     <section id="akademik-durum" aria-labelledby="durum-baslik" hidden>
       <h2 id="durum-baslik">Akademik durum</h2>
       <dl id="ozet-sayilar" class="sayilar"></dl>
-      <h3>Tamamlanan</h3>
-      <ul id="tamamlanan" class="ders-listesi"></ul>
-      <h3>Devam eden</h3>
-      <ul id="devam-eden" class="ders-listesi"></ul>
-      <h3>Başarısız</h3>
-      <ul id="basarisiz" class="ders-listesi"></ul>
-      <h3>Planlanan</h3>
-      <ul id="planlanan" class="ders-listesi"></ul>
+      <details class="grup">
+        <summary>Tamamlanan <span id="tamamlanan-sayi" class="sayi"></span></summary>
+        <ul id="tamamlanan" class="ders-listesi"></ul>
+      </details>
+      <details class="grup">
+        <summary>Devam eden <span id="devam-eden-sayi" class="sayi"></span></summary>
+        <ul id="devam-eden" class="ders-listesi"></ul>
+      </details>
+      <details class="grup">
+        <summary>Başarısız <span id="basarisiz-sayi" class="sayi"></span></summary>
+        <ul id="basarisiz" class="ders-listesi"></ul>
+      </details>
+      <details class="grup">
+        <summary>Planlanan <span id="planlanan-sayi" class="sayi"></span></summary>
+        <ul id="planlanan" class="ders-listesi"></ul>
+      </details>
     </section>
 
     <section id="plan" aria-labelledby="plan-baslik" hidden>
@@ -90,6 +102,8 @@
         <fieldset id="plan-alanlari">
           <legend id="plan-adi">Yeni plan</legend>
 
+          <h3 class="adim"><span aria-hidden="true">1</span>Dönemi ve dersleri seç</h3>
+
           <label for="donem-secimi">Dönem</label>
           <select id="donem-secimi"></select>
 
@@ -101,15 +115,17 @@
             <button type="button" id="ders-ekle">Ekle</button>
           </div>
 
-          <h3>Plandaki dersler</h3>
+          <h4>Plandaki dersler</h4>
           <ul id="plan-dersleri" class="ders-listesi"></ul>
 
+          <h3 class="adim"><span aria-hidden="true">2</span>Kural sonucuna bak</h3>
           <div id="akts" class="akts">
             <p><strong id="akts-yazi"></strong> <span id="akts-sonuc"></span></p>
             <div id="akts-cubugu" class="cubuk" aria-hidden="true"></div>
           </div>
           <ul id="bulgular" class="bulgular" aria-live="polite"></ul>
 
+          <h3 class="adim"><span aria-hidden="true">3</span>Planı kaydet</h3>
           <label for="plan-durumu">Plan durumu</label>
           <select id="plan-durumu">
             <option value="taslak">Taslak</option>
@@ -131,7 +147,7 @@
 
       <!-- fieldset, plan kaydedilirken veya karar gönderilirken bütün düğmeleri kapatır -->
       <fieldset id="oneri-alanlari" aria-labelledby="oneri-baslik">
-        <p>Öneri, profilinizdeki kayıtlı hedefe, derslerinize ve ekrandaki plana göre hazırlanır.</p>
+        <p>Hangi dersi alacağınıza karar veremediyseniz öneri isteyin. Hedefinize, derslerinize ve ekrandaki plana göre hazırlanır.</p>
         <button type="button" id="oneri-iste" class="ana">Öneri iste</button>
         <div id="oneri-mesaj" class="mesaj" role="status" tabindex="-1" hidden></div>
         <div id="oneri-kartlari"></div>

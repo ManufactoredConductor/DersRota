@@ -24,6 +24,7 @@ async function uygula(mesajId, islem, basariMetni) {
     mesajGoster(mesajId, hata.message, "hata");
   } finally {
     bul("icerik").inert = false;
+    bul(mesajId).scrollIntoView({ block: "nearest" });  // uzun listede sonuç gözden kaçmasın
   }
 }
 
@@ -175,7 +176,7 @@ async function kayitlariYukle() {
   const ogrenciId = Number(bul("kayit-ogrenci").value);
   bul("kayit-formu").hidden = !ogrenciId;
   if (!ogrenciId) {
-    bul("kayitlar").replaceChildren();
+    listeyiDoldur("kayitlar", [], "Önce bir öğrenci seçin.");
     return;
   }
   const kayitlar = await istek(`/ogrenciler/${ogrenciId}/kayitlar`);
@@ -224,12 +225,24 @@ async function baslat() {
       secenek("", "Öğrenci seçin"),
       ...veri.ogrenciler.map((ogrenci) => secenek(ogrenci.id, ogrenci.takma_ad)));
     bul("kayit-durum").replaceChildren(...KAYIT_DURUMLARI.map(([deger, metin]) => secenek(deger, metin)));
+    await kayitlariYukle();
     bul("icerik").hidden = false;
     mesajGoster("genel-mesaj", "");
   } catch (hata) {
     mesajGoster("genel-mesaj", hata.message, "hata");
     bul("yeniden-dene").hidden = false;
   }
+}
+
+// Aynı anda tek bölüm görünür.
+const sekmeler = document.querySelectorAll("[data-bolum]");
+for (const sekme of sekmeler) {
+  sekme.addEventListener("click", () => {
+    for (const diger of sekmeler) {
+      diger.setAttribute("aria-pressed", diger === sekme);
+      bul(diger.dataset.bolum).hidden = diger !== sekme;
+    }
+  });
 }
 
 bul("ders-formu").addEventListener("submit", dersKaydet);

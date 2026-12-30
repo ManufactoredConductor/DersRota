@@ -1,22 +1,22 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-rol="danisman">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DersRota - Danışman görünümü</title>
   <link rel="icon" href="logo.svg">
   <link rel="stylesheet" href="stil.css">
+  <script src="rol.js"></script>
 </head>
 <body>
   <header class="ust">
     <h1><img src="logo.svg" alt="" width="36" height="36">DersRota</h1>
-    <nav class="sekmeler" aria-label="Görünümler">
-      <a href="index.html" data-ogrenci>Öğrenci</a>
-      <a href="danisman.html" data-ogrenci aria-current="page">Danışman</a>
-      <a href="yonetim.html">Yönetim</a>
-    </nav>
+    <div class="rol">
+      <span class="rol-adi">Danışman</span>
+      <a href="giris.html" data-ogrenci>Rol değiştir</a>
+    </div>
     <div class="ogrenci-sec">
-      <label for="ogrenci-secimi">Öğrenci</label>
+      <label for="ogrenci-secimi">İncelenen öğrenci</label>
       <select id="ogrenci-secimi"></select>
     </div>
   </header>
@@ -42,14 +42,22 @@
     <section id="akademik-durum" aria-labelledby="durum-baslik">
       <h2 id="durum-baslik">Ders geçmişi</h2>
       <dl id="ozet-sayilar" class="sayilar"></dl>
-      <h3>Tamamlanan</h3>
-      <ul id="tamamlanan" class="ders-listesi"></ul>
-      <h3>Devam eden</h3>
-      <ul id="devam-eden" class="ders-listesi"></ul>
-      <h3>Başarısız</h3>
-      <ul id="basarisiz" class="ders-listesi"></ul>
-      <h3>Planlanan</h3>
-      <ul id="planlanan" class="ders-listesi"></ul>
+      <details class="grup" open>
+        <summary>Tamamlanan <span id="tamamlanan-sayi" class="sayi"></span></summary>
+        <ul id="tamamlanan" class="ders-listesi"></ul>
+      </details>
+      <details class="grup">
+        <summary>Devam eden <span id="devam-eden-sayi" class="sayi"></span></summary>
+        <ul id="devam-eden" class="ders-listesi"></ul>
+      </details>
+      <details class="grup">
+        <summary>Başarısız <span id="basarisiz-sayi" class="sayi"></span></summary>
+        <ul id="basarisiz" class="ders-listesi"></ul>
+      </details>
+      <details class="grup">
+        <summary>Planlanan <span id="planlanan-sayi" class="sayi"></span></summary>
+        <ul id="planlanan" class="ders-listesi"></ul>
+      </details>
     </section>
 
     <section id="danisman-planlar" aria-labelledby="planlar-baslik">

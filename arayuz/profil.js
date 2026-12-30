@@ -15,8 +15,11 @@ function ogrenciKarti(ogrenci) {
     bul("ogrenci-secimi").value = ogrenci.id;
     bul("ogrenci-secimi").dispatchEvent(new Event("change"));
   }, "ogrenci-karti");
+  // "ogrenci_a" -> "A". Harf yalnızca süstür, ekran okuyucu adı zaten okur.
+  const harf = oge("b", ogrenci.takma_ad.split("_").pop().charAt(0).toLocaleUpperCase("tr-TR"), "harf");
+  harf.setAttribute("aria-hidden", "true");
   kart.append(
-    oge("strong", ogrenci.takma_ad), oge("small", `${ogrenci.seviye}. sınıf`),
+    harf, oge("strong", ogrenci.takma_ad), oge("small", `${ogrenci.seviye}. sınıf`),
     oge("span", ogrenci.hedef || "Hedef yazılmamış"));
   return kart;
 }
@@ -30,7 +33,11 @@ function ogrenciSeciminiKilitle(kilitli) {
 // Seçili öğrencinin bilgilerini, öğrenci yoksa boş formu gösterir.
 function profiliCiz() {
   const ogrenci = veri.ogrenci;
-  bul("profil-baslik").textContent = ogrenci ? "Profil" : "Yeni profil";
+  bul("profil-baslik").textContent = ogrenci ? ogrenci.takma_ad : "Yeni profil";
+  bul("profil-ozet").textContent = ogrenci
+    ? `${ogrenci.seviye}. sınıf · Hedef: ${ogrenci.hedef || "yazılmamış"}`
+    : "Bilgileri doldurup kaydedin.";
+  bul("profil-detay").open = !ogrenci;  // kayıtlı profilde form kapalı başlar
   bul("takma-ad").value = ogrenci ? ogrenci.takma_ad : "";
   bul("hedef").value = ogrenci?.hedef ?? "";
   bul("seviye").value = ogrenci ? ogrenci.seviye : "1";

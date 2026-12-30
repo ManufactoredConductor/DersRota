@@ -99,8 +99,8 @@ function adresiGuncelle(planId = null) {
   if (planId) secili.set("plan", planId);
   history.replaceState(null, "", `${location.pathname}?${secili}`);
 
-  // Öğrenci ve danışman görünümleri arasında geçince aynı öğrenci açık kalır.
-  for (const baglanti of document.querySelectorAll("nav a[data-ogrenci]")) {
+  // Rol değiştirilince aynı öğrenci açık kalır.
+  for (const baglanti of document.querySelectorAll("a[data-ogrenci]")) {
     baglanti.search = veri.ogrenci ? `?ogrenci=${veri.ogrenci.id}` : "";
   }
 }

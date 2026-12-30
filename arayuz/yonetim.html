@@ -1,20 +1,20 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-rol="yonetici">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DersRota - Yönetim</title>
   <link rel="icon" href="logo.svg">
   <link rel="stylesheet" href="stil.css">
+  <script src="rol.js"></script>
 </head>
 <body>
   <header class="ust">
     <h1><img src="logo.svg" alt="" width="36" height="36">DersRota</h1>
-    <nav class="sekmeler" aria-label="Görünümler">
-      <a href="index.html" data-ogrenci>Öğrenci</a>
-      <a href="danisman.html" data-ogrenci>Danışman</a>
-      <a href="yonetim.html" aria-current="page">Yönetim</a>
-    </nav>
+    <div class="rol">
+      <span class="rol-adi">Yönetici</span>
+      <a href="giris.html">Rol değiştir</a>
+    </div>
   </header>
 
   <p class="not">
@@ -25,8 +25,15 @@
   <button type="button" id="yeniden-dene" hidden>Yeniden dene</button>
 
   <main id="icerik" class="yonetim" hidden>
-    <section aria-labelledby="ders-baslik">
+    <div class="sekmeler" role="group" aria-label="Yönetim bölümleri">
+      <button type="button" data-bolum="bolum-dersler" aria-pressed="true">Dersler</button>
+      <button type="button" data-bolum="bolum-donemler" aria-pressed="false">Dönemler</button>
+      <button type="button" data-bolum="bolum-kayitlar" aria-pressed="false">Ders kayıtları</button>
+    </div>
+
+    <section id="bolum-dersler" aria-labelledby="ders-baslik">
       <h2 id="ders-baslik">Dersler ve ön koşullar</h2>
+      <div class="form-sutunu">
       <form id="ders-formu">
         <h3 id="ders-form-adi">Yeni ders</h3>
         <label for="ders-kod">Ders kodu</label>
@@ -55,13 +62,16 @@
       </div>
       <div id="ders-mesaj" class="mesaj" role="status" hidden></div>
 
-      <h3>Ders kataloğu</h3>
-      <ul id="dersler" class="ders-listesi"></ul>
+      </div>
+      <div>
+        <h3>Ders kataloğu</h3>
+        <ul id="dersler" class="ders-listesi"></ul>
+      </div>
     </section>
 
-    <div>
-      <section aria-labelledby="donem-baslik">
+      <section id="bolum-donemler" aria-labelledby="donem-baslik" hidden>
         <h2 id="donem-baslik">Dönemler</h2>
+        <div class="form-sutunu">
         <form id="donem-formu">
           <h3 id="donem-form-adi">Yeni dönem</h3>
           <label for="donem-yil">Akademik yılın başlangıcı</label>
@@ -79,12 +89,16 @@
           </div>
         </form>
         <div id="donem-mesaj" class="mesaj" role="status" hidden></div>
-        <h3>Kayıtlı dönemler</h3>
-        <ul id="donemler" class="ders-listesi"></ul>
+        </div>
+        <div>
+          <h3>Kayıtlı dönemler</h3>
+          <ul id="donemler" class="ders-listesi"></ul>
+        </div>
       </section>
 
-      <section aria-labelledby="kayit-baslik">
+      <section id="bolum-kayitlar" aria-labelledby="kayit-baslik" hidden>
         <h2 id="kayit-baslik">Öğrencinin ders kayıtları</h2>
+        <div class="form-sutunu">
         <label for="kayit-ogrenci">Öğrenci</label>
         <select id="kayit-ogrenci"></select>
         <form id="kayit-formu" hidden>
@@ -98,9 +112,12 @@
           <div class="dugmeler"><button type="submit" class="ana">Kaydı ekle</button></div>
         </form>
         <div id="kayit-mesaj" class="mesaj" role="status" hidden></div>
-        <ul id="kayitlar" class="ders-listesi"></ul>
+        </div>
+        <div>
+          <h3>Kayıtlı dersleri</h3>
+          <ul id="kayitlar" class="ders-listesi"></ul>
+        </div>
       </section>
-    </div>
   </main>
 
   <script src="ayarlar.js"></script>

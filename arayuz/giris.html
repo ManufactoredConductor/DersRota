@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DersRota - Rol seçimi</title>
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body class="giris">
+  <main>
+    <h1><img src="logo.svg" alt="" width="52" height="52">DersRota</h1>
+    <p class="slogan">Dönemini planla, kuralları sistem denetlesin.</p>
+    <h2>Nasıl devam etmek istersiniz?</h2>
+
+    <div class="rol-kartlari">
+      <a class="rol-karti renk-mavi" href="index.html" data-secilen-rol="ogrenci">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11.5V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.5"/><path d="M22 9v6"/></svg>
+        <strong>Öğrenci</strong>
+        <span>Dönem planını hazırla, AI'den ders önerisi al.</span>
+      </a>
+      <a class="rol-karti renk-turuncu" href="danisman.html" data-secilen-rol="danisman">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M15.5 9.5l2 2 4-4.5"/></svg>
+        <strong>Danışman</strong>
+        <span>Planları, kural ihlallerini ve kararları incele.</span>
+      </a>
+      <a class="rol-karti renk-mor" href="yonetim.html" data-secilen-rol="yonetici">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3V4z"/><path d="M5 17a3 3 0 013-3h11"/><path d="M9 8h6"/></svg>
+        <strong>Yönetici</strong>
+        <span>Dersleri, ön koşulları ve dönemleri yönet.</span>
+      </a>
+    </div>
+
+    <p class="not">Bu sürümde parola yoktur, bütün veriler örnektir.</p>
+  </main>
+
+  <script src="rol.js"></script>
+  <script src="giris.js"></script>
+</body>
+</html>
