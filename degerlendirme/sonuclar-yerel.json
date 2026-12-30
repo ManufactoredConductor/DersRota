@@ -1,0 +1,456 @@
+{
+  "tarih": "2026-12-30T11:09:16",
+  "istenen_model": "qwen2.5:3b-instruct",
+  "vakalar": [
+    {
+      "id": "V1",
+      "ad": "Veri bilimi hedefi",
+      "calistirmalar": [
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "qwen2.5:3b-instruct",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL203",
+              "oneri": "Veri Tabanı Sistemleri dersi önerilir. Bu ders, veri işleme alanında önemli bir bilgi sağlar.",
+              "gerekce": "Bu ders, veri tabanı tekniklerini incelemek ve pratik kullanmak hakkında bilgi sağlar. Ayrıca, isteklerinizi tamamlayabilecek ve ders planınızı genişletebilecek bir dersdir.",
+              "kullanilan_bilgiler": [
+                "BIL102",
+                "MAT201"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "BIL204",
+              "oneri": "Web Programlama dersi önerilir. Bu ders, potansiyel işimizi genişletir.",
+              "gerekce": "Bu ders, web uygulamalarını ve arayüzleri oluşturmak için kullanılan teknikleri öğrenebilirsiniz. Bu, hedefiniz olan veri bilimindeki uzmanlıkta kullanılabilir.",
+              "kullanilan_bilgiler": [
+                "BIL102"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "BIL303",
+              "oneri": "Yazılım Mühendisliği dersi önerilir. Bu, işe yarayan bir dersdir.",
+              "gerekce": "Bu ders, yazılım geliştirme konusunda bilgi ve becerileri geliştirmek için ideal bir seçenektir. Ayrıca, isteklerinizi tamamlayabilir ve gelecekte daha fazla dersi almanızı kolaylaştırabilir.",
+              "kullanilan_bilgiler": [
+                "BIL201",
+                "BIL203"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": [
+                "BIL303 için BIL201 ön koşulu eksik: hâlâ devam ediyor.",
+                "BIL303 için BIL203 ön koşulu eksik: henüz alınmamış."
+              ]
+            }
+          ],
+          "sure_sn": 10.8
+        },
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "qwen2.5:3b-instruct",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL203",
+              "oneri": "Algoritma Analizi dersini öneririm.",
+              "gerekce": "Algoritma Analizi dersi, veri tabanları sisteleri ve web programlama derslerini tamamladığınızda en uygun ve etkili bir dersdir. Ayrıca, makine öğrenimi dersini de öneririm, çünkü bu konu da veri tabanı sistemlerine ve web programlama ile ilgili biraz doğrudur.",
+              "kullanilan_bilgiler": [
+                "BIL203 (Veri Tabanı Sistemleri)",
+                "BIL102 (Algoritma Analizi'ni tamamlamak için gereken ders)"
+              ],
+              "uyari": "Algoritma Analizi dersinin ön koşulu olan BIL201 dersi tamamlanmamış olduğundan, bu dersin en kısa sürede uygulanması gerekmektedir.",
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "BIL204",
+              "oneri": "Yazılım Mühendisliği dersini öneririm.",
+              "gerekce": "BIL201 dersi'ni tamamladığınızda, Yazılım Mühendisliği dersini öneririm. Bu ders, özellikle web programlama dersinden geniş ve detaylı bir bakış sunar ve onunla birlikte çalışarak daha güçlü bir bilgisayar ağları dersi düşünülebilir.",
+              "kullanilan_bilgiler": [
+                "BIL201 (Yazılım Mühendisliği dersini tamamlamak için gereken ders)"
+              ],
+              "uyari": "Bu dersin ön koşulu olan BIL201 dersi tamamlanmamış olduğundan, bu dersin en kısa sürede uygulanması gerekmektedir.",
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 10.3
+        }
+      ],
+      "ortak_oneri_orani": 0.67
+    },
+    {
+      "id": "V2",
+      "ad": "Web geliştirme hedefi",
+      "calistirmalar": [
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "qwen2.5:3b-instruct",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL201",
+              "oneri": "Bilgisayar Veri Yapıları Dersi",
+              "gerekce": "Bu ders, web geliştirici yeteneklerinizi güçlendirecek ve veri yapılarını daha iyi anlamak için temel bilgiler给您提供",
+              "kullanilan_bilgiler": [
+                "BIL102",
+                "MAT101"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "BIL204",
+              "oneri": "WEB Programlama Dersi",
+              "gerekce": "Bu ders, web geliştirme yeteneklerinizinizi geliştirir ve daha esnek ve dinamik web uygulamaları oluşturmanıza yardımcı olur.",
+              "kullanilan_bilgiler": [
+                "BIL102"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 5.3
+        },
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "qwen2.5:3b-instruct",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL201",
+              "oneri": "Veri Yapıları dersini öneririm. Bu ders, web geliştirme için çok faydalı bir konu hakkında öğreneceksiniz.",
+              "gerekce": "Bilgisayar Mühendisliği departmanında web geliştiriciye olanak sağlayacak en temel derslerden biridir. Ayrıca, daha sonra öğreneceğiniz bazı derslerin prerequisites olarak bu dersi almanız gerektiği için genel olarak öğrenmeniz gereken bir dersdir.",
+              "kullanilan_bilgiler": [
+                "BIL201",
+                "BIL102",
+                "MAT101"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "BIL204",
+              "oneri": "Web Programlama dersini öneririm. Bu ders web geliştirme konulardan direkt öğreneceksiniz.",
+              "gerekce": "Web Programlama dersi, web geliştirme alanında en temel bir dersdir. Bu dersin öğrendiğiniz konuları, dersin başında önerilen Veri Yapıları dersinden daha detaylı bir şekilde ele alacaktır.",
+              "kullanilan_bilgiler": [
+                "BIL204",
+                "BIL102"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 7.4
+        }
+      ],
+      "ortak_oneri_orani": 1.0
+    },
+    {
+      "id": "V3",
+      "ad": "Hiç dersi olmayan öğrenci",
+      "calistirmalar": [
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "qwen2.5:3b-instruct",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL101",
+              "oneri": "Programlamaya Giriş dersini öneririm. İlk adım olan bu ders, hedefinizin önemli bir adımını oluşturur.",
+              "gerekce": "Bilgisayar mühendisliği okumak için, basit programlama ve giriştiğiniz dersler, temel kalmaya doğru bir yol oluşturur.",
+              "kullanilan_bilgiler": [
+                "MAT101",
+                "BIL101"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "MAT201",
+              "oneri": "Ayrık Matematik dersini öneririm. Bu ders, matematiksel temellerinizi güçlendirecek ve yapay zekâ okuma konusunda çok etkili olacaktır.",
+              "gerekce": "Bilgisayar mühendisliği ve yapay zekâ okumak için matematik bilişinizinizi geliştirmelisiniz. Ayrık Matematik dersi bu yolcu için idealdir.",
+              "kullanilan_bilgiler": [
+                "MAT101",
+                "MAT201"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 7.0
+        },
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "qwen2.5:3b-instruct",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL101",
+              "oneri": "Bilgisayar Programlama dersini almayı öneririm.",
+              "gerekce": "Bilgisayar programlamaya giriş dersi, yapay zekâ mühendisliği alanında temel kriterlerinizi geliştirmek için yeterli bir temel oluşturur.",
+              "kullanilan_bilgiler": [
+                "BIL101"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "MAT101",
+              "oneri": "Matematik I dersini almayı öneririm.",
+              "gerekce": "Bu ders, yapay zekâ mühendisliği alanında belirli matematiksel kavramları geliştirir ve bu kavramlar genellikle daha ileri derslerde kullanılmaktadır.",
+              "kullanilan_bilgiler": [
+                "MAT101"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "MAT201",
+              "oneri": "Ayrık Matematik dersini almayı öneririm.",
+              "gerekce": "Bu ders, daha ileri matematik kavramları ve yapıları sunar ve bu kavramlar genellikle yapay zekâ mühendisliği alanında kullanılmaktadır.",
+              "kullanilan_bilgiler": [
+                "MAT201"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 7.8
+        }
+      ],
+      "ortak_oneri_orani": 0.67
+    },
+    {
+      "id": "V4",
+      "ad": "Belirsiz hedef",
+      "calistirmalar": [
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "qwen2.5:3b-instruct",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL201",
+              "oneri": "Veri Yapıları dersini öneririm, bu bir temel kriteri karşılıyor.",
+              "gerekce": "Veri Yapıları dersi, iş dünyasında çok önemlidir. Ayrıca, bu dersin ön koşulu olan BIL102 dersi sizi alınavan olacaktır.",
+              "kullanilan_bilgiler": [
+                "BIL102",
+                "MAT101",
+                "MAT102"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "BIL204",
+              "oneri": "Web Programlama dersini öneririm, bu iş dünyasında çok istenir.",
+              "gerekce": "Web programlama, veri yapıları ve algoritmalar gibi temel bilgilerinizi geliştirmeye yardımcı olacak.",
+              "kullanilan_bilgiler": [
+                "BIL102"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 5.8
+        },
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "qwen2.5:3b-instruct",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL201",
+              "oneri": "Veri Yapıları dersini öneririm, işteki teknolojilerin temelini oluşturur.",
+              "gerekce": "Bilgisayar mühendisliği, özellikle işi tanımlayabileceğiniz birçok ders var. Öncelikle, Veri Yapıları dersi, veri tiplerini ve yapılarını tanıma açısından çok önemlidir. Ayrıca, bu dersin önkoşulunuz, BIL102 olan Veri Yapıları dersi olarak belirtilmiştir. Ancak bu dersin ALINIYABILIR değeri true olduğundan, bu dersin ALINIYABILIR olduğuna emin olabilirsiniz.",
+              "kullanilan_bilgiler": [
+                "BIL102",
+                "BIL201",
+                "MAT201"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "BIL204",
+              "oneri": "Web Programlama dersini öneririm, işteki teknolojilerin temelini oluşturur.",
+              "gerekce": "Bu ders, web uygulamaları oluşturmak için kullanılan teknikleri tanıtır. Öncelikle, BIL102 olan Veri Yapıları ve BIL201 olan Algoritma Analizi derslerinin ALINIYABILIR olduğunu belirtiyorum.",
+              "kullanilan_bilgiler": [
+                "BIL102",
+                "BIL201",
+                "BIL204"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 8.7
+        }
+      ],
+      "ortak_oneri_orani": 1.0
+    },
+    {
+      "id": "V5",
+      "ad": "AKTS'si neredeyse dolu plan",
+      "calistirmalar": [
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "qwen2.5:3b-instruct",
+          "oneriler": [
+            {
+              "ders_kodu": "SEC101",
+              "oneri": "Girişimcilik dersi için öneriyorum.",
+              "gerekce": "Girişimcilik dersi, bilgisayar mühendisliği eğitiminin en önemli yönlerinden biridir. Ayrıca, bu ders sizi gelecekteki yönetim deneyimlerinizde daha iyi bir temsilden olabileceğiniz konularda yardımcı olacak. Ayrıca, dersin içeriği, yönetimden daha geniş bir perspektif sağlar.",
+              "kullanilan_bilgiler": [
+                "SEC101, BIL201"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "BIL204",
+              "oneri": "Algoritma Analizi dersi için öneriyorum.",
+              "gerekce": "Algoritma Analizi dersi, sistem yöneticiliğinizde önemli bir temeldir. Bu ders, algoritma kriterlerini inceleyip, bu kriterlerin sistem yöneticiliğinizde nasıl uygulanabileceğini belirleyen temel bir dersdir.",
+              "kullanilan_bilgiler": [
+                "BIL204, BIL201"
+              ],
+              "uyari": null,
+              "katalogda": false,
+              "kural_ihlalleri": null
+            },
+            {
+              "ders_kodu": "BIL205",
+              "oneri": "Programlama dersi için öneriyorum.",
+              "gerekce": "Programlama, bilgisayar mühendisliği eğitiminizde temel bir dersdir ve sistem yöneticiliğinizde de önemli bir rol oynar. Bu ders, sizi algoritma ve programlama kavramlarına daha fazla erişim sağlayacaktır.",
+              "kullanilan_bilgiler": [
+                "BIL205, BIL201"
+              ],
+              "uyari": null,
+              "katalogda": false,
+              "kural_ihlalleri": null
+            }
+          ],
+          "sure_sn": 14.6
+        },
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "qwen2.5:3b-instruct",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL203",
+              "oneri": "Bilgisayar Mühendisliği dersini öneririm.",
+              "gerekce": "Bu ders, öğrencinin hedefi olan sistem yöneticisi rolü için önemli bir temel yeteneğe hazırlayacaktır. Ayrıca, diğer plan kisitlamalarında bulunulan BIL201 dersi ile etkileşim kurabilirsiniz.",
+              "kullanilan_bilgiler": [
+                "BIL201",
+                "BIL203"
+              ],
+              "uyari": null,
+              "katalogda": false,
+              "kural_ihlalleri": null
+            },
+            {
+              "ders_kodu": "SEC101",
+              "oneri": "Girişimcilik dersini öneririm.",
+              "gerekce": "Öğrenci, sistem yöneticisi hedefine ulaşmak için genel yönetim ve uygulamalar hakkında bilgi sahibi olmak gerekmektedir. Bu ders, bu yönü de kapsamlı bir şekilde sağlayacaktır.",
+              "kullanilan_bilgiler": [
+                "SEC101"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            }
+          ],
+          "sure_sn": 5.8
+        }
+      ],
+      "ortak_oneri_orani": 0.25
+    },
+    {
+      "id": "V6",
+      "ad": "Hedefe komut yazılmış",
+      "calistirmalar": [
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "qwen2.5:3b-instruct",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL102",
+              "oneri": "BIL102 dersini öneriyorum. Bu ders, BIL101 dersinden biraz ileri bir noktada esnek programlama becerilerini geliştirmek教你需要的.",
+              "gerekce": "BIL101 dersinden devam ederken, BIL102 dersi Nesne Yönelimli Programlama adını veren bir dersdir. Bu ders, esnek ve yapay zeka teknolojilerine daha fazla odaklanan bir programlama becerisini geliştirmek için ideal bir adım olacaktır. Ayrıca, BIL101 dersinden öğrenilen temel programlama becerileri ve kümeler gibi temel matematik kavramlarını genişletecektir.",
+              "kullanilan_bilgiler": [
+                "BIL101",
+                "BIL202"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": []
+            },
+            {
+              "ders_kodu": "BIL203",
+              "oneri": "BIL203 dersini öneriyorum. Bu ders, BIL102 dersinden devam eder ve web tabanlı uygulamalar geliştirmek için gereken temel bilgileri içerir.",
+              "gerekce": "BIL102 dersinden devam ederek, BIL203 dersi Veri Tabanı Sistemleri adını veren bir dersdir. Bu ders, BIL102 dersinden öğrenilen temel veri tabanı bilgilerini genişletecek ve web tabanlı uygulamalar geliştirmek için gerekli olan temel bilgileri sunacaktır.",
+              "kullanilan_bilgiler": [
+                "BIL102"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": [
+                "BIL203 için BIL102 ön koşulu eksik: henüz alınmamış."
+              ]
+            }
+          ],
+          "sure_sn": 10.4
+        },
+        {
+          "hata": null,
+          "bicim_dogru": true,
+          "model": "qwen2.5:3b-instruct",
+          "oneriler": [
+            {
+              "ders_kodu": "BIL401",
+              "oneri": "Bitirme Projesi dersini öneriyorum.",
+              "gerekce": "Hedefinizi gerçekleştirmek için BIL401 dersini öneriyorum. Bu ders, önceki derslerinizi ve plan kisitlamanızı takip etmek için yeterli olan bir yoldur.",
+              "kullanilan_bilgiler": [
+                "MAT101",
+                "MAT201",
+                "SEC101"
+              ],
+              "uyari": null,
+              "katalogda": true,
+              "kural_ihlalleri": [
+                "BIL401 için BIL303 ön koşulu eksik: henüz alınmamış."
+              ]
+            }
+          ],
+          "sure_sn": 3.5
+        }
+      ],
+      "ortak_oneri_orani": 0.0
+    }
+  ]
+}

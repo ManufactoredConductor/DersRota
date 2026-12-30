@@ -62,7 +62,9 @@ def gecersiz_giris(istek, hata):
         if ayrinti["type"] == "json_invalid":
             mesajlar.append("Gönderilen JSON okunamadı")
             continue
-        alan = ayrinti["loc"][-1]  # örnek: ("body", "akts") -> "akts"
+        # Örnek: ("body", "akts") -> "akts". Listede sıra numarası atlanır:
+        # ("body", "ders_idler", 0) -> "ders_idler"
+        alan = [parca for parca in ayrinti["loc"] if isinstance(parca, str)][-1]
         if alan == "body":
             mesajlar.append("İstek gövdesi geçerli bir JSON nesnesi olmalıdır")
             continue

@@ -198,3 +198,11 @@ def test_gercek_servis_hatasinda_sahte_yanita_gecilmez(servis):
     servis.cevaplar = [TimeoutError()]
     with pytest.raises(ai_servisi.Ulasilamadi):
         ai_servisi.oneri_iste(GIRDI, 1)
+
+
+@pytest.mark.parametrize("deger, beklenen", [
+    ("", 15), ("60", 60), ("120", 120), ("0", 15), ("121", 15), ("-5", 15), ("abc", 15),
+])
+def test_zaman_asimi_ayarlanabilir(monkeypatch, deger, beklenen):
+    monkeypatch.setenv("AI_ZAMAN_ASIMI", deger)
+    assert ai_servisi.zaman_asimi() == beklenen

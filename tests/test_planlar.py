@@ -151,3 +151,23 @@ def test_olmayan_plan_404(istemci):
     assert istemci.delete("/planlar/9999").status_code == 404
     assert istemci.get("/planlar/9999/denetim").status_code == 404
     assert istemci.get("/ogrenciler/9999/planlar").status_code == 404
+
+
+def test_liste_icindeki_hata_alan_adini_soyler(istemci):
+    yanit = istemci.post("/planlar/denetle", json={"ogrenci_id": 1, "donem_id": 6, "ders_idler": ["x"]})
+    assert yanit.status_code == 422
+    assert yanit.json()["detail"] == "ders_idler: tam sayı olmalıdır"
+
+
+def test_donem_yili_sinirlidir(istemci):
+    for yil in (-5, 1999, 2101):
+        yanit = istemci.post("/donemler", json={"yil": yil, "ad": "Güz", "maks_akts": 30})
+        assert yanit.status_code == 422
+        assert "yil:" in yanit.json()["detail"]
+
+
+def test_onayli_plan_sonradan_ihlalli_olunca_denetim_gosterir(istemci):
+    istemci.put("/donemler/6", json={"yil": 2026, "ad": "Bahar", "maks_akts": 10})
+    plan = istemci.get("/planlar/1").json()
+    assert plan["durum"] == "onaylandi"
+    assert [ihlal["kural"] for ihlal in plan["denetim"]["ihlaller"]] == ["AKTS_ASIMI"]

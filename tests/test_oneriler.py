@@ -79,7 +79,8 @@ def test_ai_ye_giden_veri(istemci, ai):
     # Tamamlanan, devam eden ve plandaki dersler katalogda yoktur.
     assert not katalog.keys() & {"BIL101", "MAT201", "BIL201", "IST201", "SEC101"}
     assert katalog["BIL301"] == {"kod": "BIL301", "ad": "Yapay Zekâya Giriş", "akts": 6,
-                                 "onkosullar": ["BIL201", "IST201"]}
+                                 "onkosullar": ["BIL201", "IST201"], "alinabilir": False}
+    assert katalog["BIL203"]["alinabilir"] is True
 
 
 def test_giden_http_isteginde_takma_ad_id_ve_not_yok(istemci, monkeypatch):
