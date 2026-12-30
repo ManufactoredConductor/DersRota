@@ -4,12 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DersRota</title>
-  <link rel="icon" href="data:,">
+  <link rel="icon" href="logo.svg">
   <link rel="stylesheet" href="stil.css">
 </head>
 <body>
   <header class="ust">
-    <h1>DersRota</h1>
+    <h1><img src="logo.svg" alt="" width="36" height="36">DersRota</h1>
+    <nav class="sekmeler" aria-label="Görünümler">
+      <a href="index.html" data-ogrenci aria-current="page">Öğrenci</a>
+      <a href="danisman.html" data-ogrenci>Danışman</a>
+      <a href="yonetim.html">Yönetim</a>
+    </nav>
     <div class="ogrenci-sec">
       <label for="ogrenci-secimi">Öğrenci</label>
       <select id="ogrenci-secimi"></select>
@@ -26,7 +31,11 @@
   <button type="button" id="yeniden-dene" hidden>Yeniden dene</button>
 
   <main id="icerik" hidden>
-    <p id="secim-yok" class="bos">Başlamak için bir öğrenci seçin veya yeni profil oluşturun.</p>
+    <div id="secim-yok" class="karsilama">
+      <h2>Dönemini planla, kuralları sistem denetlesin</h2>
+      <p>Bir öğrenci seçin veya üstten yeni profil oluşturun.</p>
+      <div id="ogrenci-kartlari" class="ogrenci-kartlari"></div>
+    </div>
 
     <section id="profil" aria-labelledby="profil-baslik" hidden>
       <h2 id="profil-baslik">Profil</h2>
@@ -54,6 +63,7 @@
 
     <section id="akademik-durum" aria-labelledby="durum-baslik" hidden>
       <h2 id="durum-baslik">Akademik durum</h2>
+      <dl id="ozet-sayilar" class="sayilar"></dl>
       <h3>Tamamlanan</h3>
       <ul id="tamamlanan" class="ders-listesi"></ul>
       <h3>Devam eden</h3>

@@ -13,6 +13,8 @@
 | `plan.js` | Dönem planı, denetim sonucu, kaydetme ve silme |
 | `oneri.js` | AI önerileri, karar düğmeleri ve öneri geçmişi (P3-14, #19) |
 | `uygulama.js` | Sayfanın açılışı ve öğrenci değiştirme |
+| `danisman.html`, `danisman.js` | Danışman görünümü: geçmiş, planlar, ihlaller ve öneri kararları, yalnızca okunur (FR-10) |
+| `yonetim.html`, `yonetim.js` | Ders, ön koşul, dönem ve ders kaydı yönetimi (FR-02) |
 
 Kurallar JavaScript'te yazılı değildir. Plan her değiştiğinde API'ye gönderilir ve `api/kural_motoru.py` sonucu gösterilir.
 
