@@ -12,15 +12,15 @@
 
 | Süre | Yapılacak | Söylenecek | Kanıt |
 |---|---|---|---|
-| 0:00 | Karşılama ekranını göster | Öğrenci dönemini planlıyor, kuralları sistem denetliyor | FR-01 |
+| 0:00 | Rol seçim ekranını göster, **Öğrenci**'ye gir | Öğrenci dönemini planlıyor, kuralları sistem denetliyor | FR-01 |
 | 0:30 | `ogrenci_b` seç, **Yeni plan**, BIL201 ekle | BIL102 eksik. Bunu AI değil, kural motoru söylüyor | AC-02 |
 | 1:15 | Durumu "Onaylandı" yapıp kaydet | İhlalli plan onaylanamıyor | FR-05 |
 | 1:45 | BIL201'i çıkar, SEC101 ekle, durumu "Taslak" yapıp kaydet, sayfayı yenile | Plan veri tabanından geri geldi | AC-01 |
 | 2:30 | `ogrenci_c`, Plan 3 | 31/30 AKTS, sınır aşılmış | AC-03 |
 | 3:00 | `ogrenci_a`, **Yeni plan**, **Öneri iste** | AI'ye takma ad ve notlar gitmiyor, her öneri kural motorundan geçiyor | AC-04, AC-05 |
 | 4:00 | Uygun bir öneriyi kabul et, birini reddet, planı kaydet | Karar öğrencinin, AI yalnızca tavsiye veriyor | FR-07 |
-| 4:45 | **Danışman** sekmesi | Aynı öğrencinin planı ve az önceki kararları burada, salt okunur | FR-10, AC-07 |
-| 5:15 | **Yönetim** sekmesi, bir ders ve ön koşul ekle | Katalog ve kurallar kodda sabit değil | FR-02 |
+| 4:45 | **Rol değiştir**, **Danışman** | Aynı öğrencinin planı ve az önceki kararları burada, salt okunur | FR-10, AC-07 |
+| 5:15 | **Rol değiştir**, **Yönetici**, bir ders ve ön koşul ekle | Katalog ve kurallar kodda sabit değil | FR-02 |
 
 ## Bir şey ters giderse
 
@@ -36,5 +36,5 @@
 | Neden SQLite? | Kurulum gerektirmez, ilişkisel kısıtları destekler. Çok kullanıcılı kullanımda PostgreSQL'e geçilebilir |
 | AI'ye hangi veri gidiyor? | Hedef, tamamlanan ders kodları, ders kataloğu ve AKTS sınırı |
 | Ders saati çakışması? | Kural tanımlandı ama denetlenmiyor, veri modelinde ders saati yok |
-| Giriş neden yok? | Veriler sentetik, kapsam dışı bırakıldı. Gerçek kullanım için gerekir |
+| Giriş neden yok? | Roller ayrı ekranlarda, ama parola yok. Şartname istemiyor, veriler sentetik. Gerçek kullanım için gerekir |
 | Yapay zekâyla mı kodladınız? | Dürüst yanıt verin: AI kod ajanı kullanıldı, test kayıtlarında da yazılı |

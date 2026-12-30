@@ -20,6 +20,6 @@
 
 ## Kabul edilen riskler
 
-- **Giriş ve yetki yoktur.** API'ye erişen herkes bütün kayıtları değiştirebilir. Danışmanın salt okunur olması arayüzle sınırlıdır, API'de zorlanmaz. Uygulama yalnızca kendi bilgisayarınızda ve sentetik veriyle çalıştırılmalıdır. Gerçek kullanımdan önce giriş ve rol denetimi gerekir.
+- **Giriş ve yetki yoktur.** Açılıştaki rol seçimi yalnızca ekranları ayırır, parola sormaz. API'ye erişen herkes bütün kayıtları değiştirebilir. Danışmanın salt okunur olması arayüzle sınırlıdır, API'de zorlanmaz. Uygulama yalnızca kendi bilgisayarınızda ve sentetik veriyle çalıştırılmalıdır. Gerçek kullanımdan önce giriş ve rol denetimi gerekir.
 - **Hedef serbest metindir.** Öğrenci kişisel bilgi yazarsa AI servisine gider. Ekranda uyarı vardır.
 - **İstek sayacı bellektedir.** API yeniden başlayınca sıfırlanır, bu yüzden servisin panelinden de sınır konmalıdır.

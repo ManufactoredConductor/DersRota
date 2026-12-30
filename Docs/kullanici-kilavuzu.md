@@ -2,14 +2,16 @@
 
 > İlgili görev: P3-21. Kurulum: [README](../README.md). Bütün öğrenciler, dersler ve kurallar örnektir.
 
-Üst menüde üç görünüm vardır: **Öğrenci**, **Danışman** ve **Yönetim**. Giriş yapmak gerekmez.
+Açılışta rolünüzü seçin: **Öğrenci**, **Danışman** veya **Yönetici**. Parola gerekmez. Başka bir ekrana geçmek için üstteki **Rol değiştir** bağlantısına basın.
+
+![Rol seçimi](ekran-goruntuleri/giris.png)
 
 ## Öğrenci
 
 ![Karşılama ekranı](ekran-goruntuleri/karsilama.png)
 
 1. Karşılama ekranından bir öğrenci seçin veya **Yeni profil** ile takma ad, hedef ve sınıf girin. Gerçek ad yazmayın.
-2. **Akademik durum** bölümünde tamamlanan, devam eden, başarısız ve planlanan dersleri görün.
+2. **Akademik durum** bölümünde toplam AKTS'leri görün. Dersleri görmek için gruba, bilgileri değiştirmek için **Profili düzenle** satırına tıklayın.
 3. **Dönem planı** bölümünde dönemi seçin, ders ekleyin. Toplam AKTS ve kural ihlalleri hemen görünür.
 4. **Planı kaydet** düğmesine basın. İhlalli plan taslak olarak kaydedilir, ama "Onaylandı" yapılamaz.
 
@@ -30,9 +32,11 @@
 
 Üstten öğrenciyi seçin. Ders geçmişi, planlar, ihlaller ve AI önerilerine verilen kararlar birlikte görünür. İhlalli planlar solda "Görüşülmesi gereken plan" olarak yazılır. Bu görünüm hiçbir şeyi değiştirmez.
 
-## Yönetim
+## Yönetici
 
 ![Yönetim görünümü](ekran-goruntuleri/yonetim.png)
+
+Üstteki üç sekmeyle bölüm değiştirin:
 
 - **Dersler:** ekleyin, düzenleyin veya silin. Bir dersi düzenlerken ön koşulları da görünür. Döngü oluşturan ön koşul kabul edilmez.
 - **Dönemler:** yıl, dönem ve AKTS sınırını yönetin.

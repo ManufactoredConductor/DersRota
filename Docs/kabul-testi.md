@@ -6,7 +6,7 @@
 **Ortam:** Windows 11, Python 3.11, Google Chrome. Temiz bir kopyada, yeni kurulan veri tabanıyla.  
 **Çalıştıran:** Testleri AI kod ajanı (Claude) çalıştırdı. AC-05 ve AC-07 için örnek yanıt (`AI_SAHTE=1`), AC-04 için gerçek AI kullanıldı.
 
-**Özet:** Otomatik testlerde 178/178, tarayıcı kontrollerinde 37/37 geçti.
+**Özet:** Otomatik testlerde 178/178, tarayıcı kontrollerinde 49/49 geçti.
 
 ## Kabul kriterleri
 
@@ -20,6 +20,21 @@
 | AC-06 | FR-09, NFR-05 | AI ayarı yokken öneri istendi, sonra elle plan kaydedildi | Anlaşılır mesaj çıktı, plan kaydedildi | `test_ai_servisi.py`, `test_oneriler.py` | Geçti |
 | AC-07 | FR-08, FR-10 | Bir öneri kabul, biri reddedildi, sayfa yenilendi | İki karar da öğrenci ekranında geri geldi, ret danışman ekranında da görüldü | `test_oneriler.py`, `test_danisman.py` | Geçti |
 | AC-08 | FR-01, FR-02, NFR-02, NFR-03 | Repo klonlandı, `db/init_db.py` çalıştırıldı, Git geçmişinde yaygın anahtar biçimleri arandı | 21/21 kontrol geçti, anahtar bulunmadı | `test_api.py` | Geçti |
+
+## Rol seçimi
+
+| Yapılan | Gerçekleşen | Sonuç |
+|---|---|---|
+| Üç sayfa da rol seçilmeden açıldı | Rol seçim ekranına yönlendirildi | Geçti |
+| Danışman rolüyle yönetim sayfası açıldı | Rol seçim ekranına yönlendirildi | Geçti |
+| Rol seçilip sayfa yenilendi | Rol korundu | Geçti |
+
+## Profil (FR-01)
+
+| Yapılan | Gerçekleşen | Sonuç |
+|---|---|---|
+| Kayıtlı profil açılıp hedefi değiştirildi | Yeni hedef özet satırında göründü | Geçti |
+| Yeni profil oluşturuldu | Boş dönem planıyla açıldı | Geçti |
 
 ## Danışman ekranı (FR-10)
 
@@ -57,5 +72,5 @@
 ## Bilinen sınırlar
 
 - Ders saati çakışması denetlenmez ([akademik-kurallar.md](akademik-kurallar.md), Kural 5).
-- Giriş sistemi yoktur: adresi bilen herkes bütün ekranları açabilir. Bütün veriler sentetiktir.
+- Giriş sistemi yoktur: rol seçimi ekranları ayırır, ama parola olmadığı için herkes her rolü seçebilir. Bütün veriler sentetiktir.
 - Gerçek telefon, Firefox ve Safari denenmedi.

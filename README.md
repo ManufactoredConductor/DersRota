@@ -27,9 +27,7 @@ Her çalıştırmada iki ayrı pencere açın:
 
 | Görünüm | Adres |
 |---|---|
-| Öğrenci | http://127.0.0.1:5500 |
-| Danışman | http://127.0.0.1:5500/danisman.html |
-| Yönetim | http://127.0.0.1:5500/yonetim.html |
+| Uygulama (açılışta öğrenci, danışman veya yönetici rolü seçilir) | http://127.0.0.1:5500 |
 | API belgeleri | http://127.0.0.1:8000/docs |
 
 AI önerisi için `.env` dosyası gerekir: [Docs/ai-kullanimi.md](Docs/ai-kullanimi.md). Dosya yoksa öneri dışındaki her şey çalışır.
