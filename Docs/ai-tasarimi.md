@@ -35,12 +35,14 @@ Yalnızca aşağıdaki alanlar gönderilir. Takma ad, öğrenci id'si, plan id's
 |---|---|---|---|
 | `hedef` | metin, en fazla 300 karakter | Evet | Öğrencinin akademik hedefi |
 | `tamamlanan_dersler` | ders kodu listesi | Evet | Boş liste olabilir |
-| `ders_katalogu` | nesne listesi | Evet | Önerilebilecek dersler: `kod`, `ad`, `akts`, `onkosullar` |
+| `ders_katalogu` | nesne listesi | Evet | Önerilebilecek dersler: `kod`, `ad`, `akts`, `onkosullar`, `alinabilir` |
 | `plan_kisitlari.maks_akts` | tam sayı | Evet | Dönemin AKTS sınırı |
 | `plan_kisitlari.plandaki_dersler` | ders kodu listesi | Evet | Ekranda seçili dersler |
 | `plan_kisitlari.kalan_akts` | tam sayı | Evet | Sınırdan plandaki dersler çıkarılınca kalan |
 
 Kataloğa tamamlanan, devam eden ve zaten planda olan dersler konmaz. Hedef boşsa AI çağrılmaz, öğrenciden önce hedefini yazması istenir.
+
+`alinabilir`, kural motorunun o dersle ilgili sonucudur (4. haftada eklendi). AI'ye yol gösterir, ama yanıttaki her ders yine kural motorundan geçer.
 
 Örnek (`ogrenci_a`, katalog kısaltılmıştır):
 
@@ -49,9 +51,9 @@ Kataloğa tamamlanan, devam eden ve zaten planda olan dersler konmaz. Hedef boş
   "hedef": "Veri bilimi alanında uzmanlaşmak",
   "tamamlanan_dersler": ["BIL101", "BIL102", "MAT101", "MAT102", "MAT201"],
   "ders_katalogu": [
-    {"kod": "BIL203", "ad": "Veri Tabanı Sistemleri", "akts": 6, "onkosullar": ["BIL102"]},
-    {"kod": "BIL204", "ad": "Web Programlama", "akts": 5, "onkosullar": ["BIL102"]},
-    {"kod": "BIL301", "ad": "Yapay Zekâya Giriş", "akts": 6, "onkosullar": ["BIL201", "IST201"]}
+    {"kod": "BIL203", "ad": "Veri Tabanı Sistemleri", "akts": 6, "onkosullar": ["BIL102"], "alinabilir": true},
+    {"kod": "BIL204", "ad": "Web Programlama", "akts": 5, "onkosullar": ["BIL102"], "alinabilir": true},
+    {"kod": "BIL301", "ad": "Yapay Zekâya Giriş", "akts": 6, "onkosullar": ["BIL201", "IST201"], "alinabilir": false}
   ],
   "plan_kisitlari": {
     "maks_akts": 30,
@@ -96,7 +98,7 @@ Hiçbir hata planı değiştirmez. Ders ekleme, denetim ve kaydetme AI'yi çağ�
 
 | Durum | Sistem ne yapar | Kullanıcı ne görür |
 |---|---|---|
-| Zaman aşımı (15 sn) veya bağlantı yok | İsteği keser, kendiliğinden yinelemez | "Öneri şu anda alınamıyor. Planınızı elle hazırlamaya devam edebilirsiniz." |
+| Zaman aşımı (varsayılan 15 sn) veya bağlantı yok | İsteği keser, kendiliğinden yinelemez | "Öneri şu anda alınamıyor. Planınızı elle hazırlamaya devam edebilirsiniz." |
 | Bozuk JSON veya eksik alan | Bir kez yeniden ister, yine bozuksa atar | Aynı mesaj |
 | Katalogda olmayan ders | O öneriyi atar, günlüğe yazar. Öneri kalmazsa hata sayar | Kalan öneriler, yoksa "Uygun bir öneri üretilemedi." |
 | Kural çelişkisi | Öneriyi ihlal mesajıyla işaretler, kabul düğmesini kapatır | "Bu ders şu an alınamaz:" ve kuralın mesajı |

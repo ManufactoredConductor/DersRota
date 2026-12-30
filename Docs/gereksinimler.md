@@ -2,7 +2,7 @@
 
 > İlgili görev: P3-02 (#2). Kaynak: Proje 3 Teknik Şartname, bölüm 2, 3 ve 6.
 
-Durum sütunu 2. haftanın sonunu gösterir.
+Durum sütunu 30 Aralık 2026 tarihini gösterir. Test kanıtları: [kabul-testi.md](kabul-testi.md)
 
 ## Fonksiyonel gereksinimler
 
@@ -11,10 +11,10 @@ Durum sütunu 2. haftanın sonunu gösterir.
 | No | Gereksinim | Ölçülebilir kabul kriteri | AC | Durum |
 |---|---|---|---|---|
 | FR-01 | Öğrenci akademik profili oluşturulur ve düzenlenir. | Takma ad, hedef ve seviye kaydedilir, sayfa yenilenince aynı değerler gelir. Aynı takma ad ikinci kez kaydedilemez. | AC-08 | Hazır |
-| FR-02 | Ders, dönem, AKTS ve ön koşul bilgileri yönetilir. | Dört bilgi için ekleme, okuma ve silme, ders ve dönem için güncelleme çalışır. Ön koşul döngüsü reddedilir. | AC-08 | API hazır, ekranı yok |
+| FR-02 | Ders, dönem, AKTS ve ön koşul bilgileri yönetilir. | Dört bilgi için ekleme, okuma ve silme, ders ve dönem için güncelleme çalışır. Ön koşul döngüsü reddedilir. | AC-08 | Hazır |
 | FR-03 | Tamamlanan ve planlanan dersler görüntülenir. | Örnek öğrencinin bütün ders kayıtları duruma göre ayrılmış gösterilir. Kayıtlı planlardaki dersler "Planlanan" altında yer alır. | AC-01 | Hazır |
 | FR-04 | Dönem planı oluşturulur ve veri tabanına kaydedilir. | Kaydedilen plan sayfa yenilenince aynı dönem, durum ve derslerle açılır. Hatalı istekte yarım kayıt kalmaz. | AC-01 | Hazır |
-| FR-10 | Plan ve geçmiş, danışman ve öğrenci bakış açısıyla gösterilebilir. | Danışman ekranında seçilen öğrencinin geçmişi, planları ve ihlalleri görünür, düzenleme düğmesi bulunmaz. | AC-07 | Tasarım |
+| FR-10 | Plan ve geçmiş, danışman ve öğrenci bakış açısıyla gösterilebilir. | Danışman ekranında seçilen öğrencinin geçmişi, planları ve ihlalleri görünür, düzenleme düğmesi bulunmaz. | AC-07 | Hazır |
 
 ### Kural denetimi (deterministik, AI kullanmaz)
 
@@ -26,21 +26,21 @@ Durum sütunu 2. haftanın sonunu gösterir.
 
 | No | Gereksinim | Ölçülebilir kabul kriteri | AC | Durum |
 |---|---|---|---|---|
-| FR-06 | AI, öğrencinin hedefine ve kayıtlarına bağlı gerekçeli öneri üretir. | Hedefi dolu bir öğrenci için en az 1 öneri gelir. Her önerinin gerekçesi doludur ve hedefe veya tamamlanan bir derse dayanır. | AC-04 | Tasarım |
-| FR-07 | AI önerisi tavsiye olarak sunulur; kullanıcı reddedebilir veya düzenleyebilir. | Her öneride "Tavsiye" etiketi ile kabul, düzenle ve reddet seçenekleri bulunur. Kullanıcı seçmeden plan değişmez. | AC-05 | Tasarım |
-| FR-08 | AI önerileri, gerekçeleri ve kullanıcı kararları saklanır. | Sayfa yenilenince önerinin metni, gerekçesi, model sürümü ve kararı geri okunur. | AC-07 | Tablo hazır |
-| FR-09 | Öneri üretilemezse kullanıcıyı bilgilendiren güvenli hata akışı vardır. | [ai-tasarimi.md](ai-tasarimi.md) içindeki her hata hâlinde Türkçe mesaj çıkar ve plan kaydetme çalışmaya devam eder. | AC-06 | Tasarım |
+| FR-06 | AI, öğrencinin hedefine ve kayıtlarına bağlı gerekçeli öneri üretir. | Hedefi dolu bir öğrenci için en az 1 öneri gelir. Her önerinin gerekçesi doludur ve hedefe veya tamamlanan bir derse dayanır. | AC-04 | Hazır |
+| FR-07 | AI önerisi tavsiye olarak sunulur; kullanıcı reddedebilir veya düzenleyebilir. | Her öneride "Tavsiye" etiketi ile kabul, düzenle ve reddet seçenekleri bulunur. Kullanıcı seçmeden plan değişmez. | AC-05 | Hazır |
+| FR-08 | AI önerileri, gerekçeleri ve kullanıcı kararları saklanır. | Sayfa yenilenince önerinin metni, gerekçesi, model sürümü ve kararı geri okunur. | AC-07 | Hazır |
+| FR-09 | Öneri üretilemezse kullanıcıyı bilgilendiren güvenli hata akışı vardır. | [ai-tasarimi.md](ai-tasarimi.md) içindeki her hata hâlinde Türkçe mesaj çıkar ve plan kaydetme çalışmaya devam eder. | AC-06 | Hazır |
 
 ## Fonksiyonel olmayan gereksinimler
 
 | No | Gereksinim | Ölçülebilir kabul kriteri | AC | Durum |
 |---|---|---|---|---|
 | NFR-01 | Mobil ve masaüstüne uyumlu tasarım, okunabilir formlar. | 360 px ve 1200 px genişlikte yatay kaydırma çıkmaz. Her form alanının etiketi vardır. | AC-01 | Hazır |
-| NFR-02 | API anahtarları istemci kodunda veya GitHub'da bulunmaz. | `arayuz/` klasöründe ve Git geçmişinde anahtar yoktur. `.env` dosyası `.gitignore` içindedir. | AC-08 | Şu an anahtar yok |
+| NFR-02 | API anahtarları istemci kodunda veya GitHub'da bulunmaz. | `arayuz/` klasöründe ve Git geçmişinde anahtar yoktur. `.env` dosyası `.gitignore` içindedir. | AC-08 | Hazır |
 | NFR-03 | Gerçek öğrencilerin hassas bilgileri kullanılmaz. | Örnek veride yalnızca takma ad vardır. Profil formu gerçek ad yazılmaması için uyarır. | AC-08 | Hazır |
-| NFR-04 | AI çıktısı kural denetiminden geçmeden kabul edilmez. | Ön koşulu eksik veya AKTS'yi aşan öneri, FR-05'teki motorla işaretlenir ve uyarısız gösterilmez. | AC-05 | Kural motoru hazır |
-| NFR-05 | AI kesintisinde manuel planlama çalışır. | AI kapalıyken plan oluşturma, denetleme ve kaydetme tamamlanır. | AC-06 | Planlama AI'siz çalışıyor, kesinti 3. haftada sınanacak |
-| NFR-06 | Öneride hangi hedef ve bilgilerin kullanıldığı belirtilir. | Her öneride kullanılan bilgiler listesi en az 1 öge içerir ve ekranda görünür. | AC-04 | Tasarım |
+| NFR-04 | AI çıktısı kural denetiminden geçmeden kabul edilmez. | Ön koşulu eksik veya AKTS'yi aşan öneri, FR-05'teki motorla işaretlenir ve uyarısız gösterilmez. | AC-05 | Hazır |
+| NFR-05 | AI kesintisinde manuel planlama çalışır. | AI kapalıyken plan oluşturma, denetleme ve kaydetme tamamlanır. | AC-06 | Hazır |
+| NFR-06 | Öneride hangi hedef ve bilgilerin kullanıldığı belirtilir. | Her öneride kullanılan bilgiler listesi en az 1 öge içerir ve ekranda görünür. | AC-04 | Hazır |
 
 ## Kabul kriterleri
 

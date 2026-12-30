@@ -19,6 +19,8 @@ Verilen karar değiştirilemez. Karar verilmeyen öneriler geçmişte "Karar bek
 
 ## Ekranlar
 
+Görüntüler 3. haftadandır. Renkler ve menü 4. haftada yenilendi, işleyiş aynıdır.
+
 ![Kurala uygun öneri](ekran-goruntuleri/oneri.png)
 
 *Kurala uygun öneri. Sahte yanıtla alınmıştır, gerçek AI çıktısı değildir.*
@@ -40,7 +42,7 @@ Verilen karar değiştirilemez. Karar verilmeyen öneriler geçmişte "Karar bek
 | Adım | Ne olur | Dosya |
 |---|---|---|
 | 1. Girdi | Hedef, ders kodları ve katalog toplanır | `api/rotalar/oneriler.py` |
-| 2. AI | İstek OpenAI uyumlu `chat/completions` ile gönderilir, 15 saniye beklenir | `api/ai_servisi.py` |
+| 2. AI | İstek OpenAI uyumlu `chat/completions` ile gönderilir, en çok `AI_ZAMAN_ASIMI` saniye (varsayılan 15) beklenir | `api/ai_servisi.py` |
 | 3. Biçim denetimi | JSON, zorunlu alanlar ve uzunluklar denetlenir. Bozuksa bir kez yeniden istenir | `api/ai_servisi.py` |
 | 4. Katalog denetimi | Katalogda olmayan veya tekrar eden ders atılır | `api/rotalar/oneriler.py` |
 | 5. Kural motoru | Ders, plana eklenmiş gibi denetlenir | `api/kural_motoru.py` |
@@ -55,7 +57,7 @@ AI yalnızca önerir. Bir dersin alınıp alınamayacağına kural motoru karar 
 |---|---|
 | Akademik hedefin ilk 300 karakteri | Takma ad |
 | Tamamlanan derslerin kodları | Öğrenci, plan ve ders id'leri |
-| Önerilebilecek derslerin kodu, adı, AKTS'si ve ön koşulları | Harf notları |
+| Önerilebilecek derslerin kodu, adı, AKTS'si, ön koşulları ve şu an alınabilir olup olmadığı | Harf notları |
 | Plandaki derslerin kodları | Devam eden ve başarısız derslerin durumu |
 | Dönemin AKTS sınırı ve kalan AKTS | Sınıf düzeyi, dönemin yılı ve adı |
 
@@ -80,7 +82,7 @@ notepad .env
 
 | Ayar | Groq | Gemini | Ollama (kendi bilgisayarınızda) |
 |---|---|---|---|
-| `AI_ADRES` | `https://api.groq.com/openai/v1` | `https://generativelanguage.googleapis.com/v1beta/openai` | `http://localhost:11434/v1` |
+| `AI_ADRES` | `https://api.groq.com/openai/v1` | `https://generativelanguage.googleapis.com/v1beta/openai` | `http://127.0.0.1:11434/v1` |
 | `AI_MODEL` | Groq belgelerindeki model adı | Gemini belgelerindeki model adı | İndirdiğiniz modelin adı |
 | `AI_ANAHTAR` | Groq konsolundan alınan anahtar | Google AI Studio'dan alınan anahtar | `ollama` |
 
@@ -90,9 +92,11 @@ Ayar değişince API'yi `Ctrl + C` ile durdurup yeniden başlatın. Aynı adla t
 
 `.env` dosyası `.gitignore` içindedir. Anahtarı başka bir dosyaya, issue'ya veya ekran görüntüsüne koymayın. Sızarsa servisin sayfasından hemen iptal edin.
 
-**Kullanılan model:** ekip kararı bekleniyor.
+**Kullanılan modeller:** asıl servis Groq üzerinde `openai/gpt-oss-120b`, yedek olarak bilgisayarda Ollama ile `qwen2.5:3b-instruct`. Ölçümler: [ai-degerlendirme.md](ai-degerlendirme.md)
 
-**Maliyet:** ekip kararı bekleniyor.
+**Maliyet sınırı:** günde en fazla 80 dış istek (aşağıda). Ollama kendi bilgisayarınızda çalışır, istek başına ücret yoktur.
+
+Ollama yanıtı yavaş olabilir, `.env` içine `AI_ZAMAN_ASIMI=60` yazın.
 
 ### Anahtar olmadan deneme
 
@@ -123,6 +127,6 @@ Sayaç yalnızca bellekte tutulur: API yeniden başlayınca sıfırlanır. Bu y�
 - AI yalnızca ders adını, AKTS'yi ve ön koşulu bilir. Dersin içeriğini, saatini ve kontenjanını bilmez.
 - Aynı soruya farklı zamanlarda farklı öneri verebilir.
 - Gerekçe inandırıcı görünse de yanlış olabilir. Kural motoru dersi denetler, gerekçe metnini denetlemez.
-- Devam eden dersler AI'ye bildirilmediği için AI, ön koşulu henüz bitmemiş ders önerebilir. Kural motoru bunu engeller.
-- 15 saniyelik sınır, sunucunun sessiz kaldığı süreye uygulanır. Yeniden deneme olursa toplam bekleme yaklaşık 30 saniyeyi bulabilir.
+- AI, `alinabilir` bilgisine rağmen alınamayacak bir ders önerebilir. Kural motoru bunu engeller.
+- Bekleme sınırı, sunucunun sessiz kaldığı süreye uygulanır. Yeniden deneme olursa toplam bekleme sınırın yaklaşık iki katını bulabilir.
 - Giriş sistemi yoktur. API'ye erişen herkes, seçtiği öğrenci adına öneri isteyebilir.
