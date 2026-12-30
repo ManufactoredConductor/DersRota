@@ -41,6 +41,13 @@ function oge(etiket, metin = "", sinif = "") {
   return yeni;
 }
 
+function dugme(metin, tiklaninca, sinif = "") {
+  const yeni = oge("button", metin, sinif);
+  yeni.type = "button";
+  yeni.addEventListener("click", tiklaninca);
+  return yeni;
+}
+
 function secenek(deger, metin) {
   const yeni = oge("option", metin);
   yeni.value = deger;
@@ -65,6 +72,25 @@ const donemAdi = (donem) => `${donem.yil}-${donem.yil + 1} ${donem.ad}`;
 
 const durumAdi = (durum) => (durum === "onaylandi" ? "Onaylandı" : "Taslak");
 
+// ---------- AI önerisi gösterimi: öğrenci ve danışman ekranı birlikte kullanır ----------
+
+const SAHTE_MODEL = "sahte-yanit";
+const KARAR_ADLARI = {
+  beklemede: "Karar bekliyor",
+  kabul: "Kabul edildi",
+  ret: "Reddedildi",
+  duzenlendi: "Düzenlendi",
+};
+
+const modelAdi = (model) => (model === SAHTE_MODEL ? "Örnek yanıt, gerçek AI değil" : `Model: ${model}`);
+
+// API tarihi UTC verir ("2026-12-28 09:30:00"), ekranda yerel saat gösterilir.
+const tarihYaz = (tarih) => new Date(`${tarih.replace(" ", "T")}Z`)
+  .toLocaleString("tr-TR", { dateStyle: "medium", timeStyle: "short" });
+
+// Metnin her satırını ayrı paragraf yapar.
+const paragraflar = (metin) => (metin ?? "").split("\n").filter(Boolean).map((satir) => oge("p", satir));
+
 // Adres çubuğunda yalnızca seçili id'ler tutulur: ?ogrenci=1&plan=2
 // Sayfa yenilenince uygulama.js bu id'lerle veriyi yeniden API'den ister.
 function adresiGuncelle(planId = null) {
@@ -72,4 +98,9 @@ function adresiGuncelle(planId = null) {
   if (veri.ogrenci) secili.set("ogrenci", veri.ogrenci.id);
   if (planId) secili.set("plan", planId);
   history.replaceState(null, "", `${location.pathname}?${secili}`);
+
+  // Öğrenci ve danışman görünümleri arasında geçince aynı öğrenci açık kalır.
+  for (const baglanti of document.querySelectorAll("nav a[data-ogrenci]")) {
+    baglanti.search = veri.ogrenci ? `?ogrenci=${veri.ogrenci.id}` : "";
+  }
 }

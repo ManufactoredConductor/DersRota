@@ -67,6 +67,8 @@ def girdiyi_hazirla(ogrenci_id: int, donem_id: int, ders_idler: list[int],
                 "ad": ders["ad"],
                 "akts": ders["akts"],
                 "onkosullar": [onkosul["kod"] for onkosul in onkosullari_listele(ders["id"], db)],
+                # Kural motorunun sonucu. AI'ye yol gösterir, yanıt yine de yeniden denetlenir.
+                "alinabilir": not engelleri_bul(ogrenci_id, donem_id, ders_idler, ders, db),
             }
             for ders in dersler
             if ders["id"] not in tamamlanan | devam_eden | set(ders_idler)

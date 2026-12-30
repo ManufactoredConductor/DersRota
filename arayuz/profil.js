@@ -6,6 +6,19 @@ function ogrenciListesiniCiz() {
     ...veri.ogrenciler.map((ogrenci) => secenek(ogrenci.id, ogrenci.takma_ad)),
   );
   bul("ogrenci-secimi").value = veri.ogrenci ? veri.ogrenci.id : "";
+  bul("ogrenci-kartlari").replaceChildren(...veri.ogrenciler.map(ogrenciKarti));
+}
+
+// Karşılama ekranındaki kart, üstteki listeden seçim yapmakla aynı işi görür.
+function ogrenciKarti(ogrenci) {
+  const kart = dugme("", () => {
+    bul("ogrenci-secimi").value = ogrenci.id;
+    bul("ogrenci-secimi").dispatchEvent(new Event("change"));
+  }, "ogrenci-karti");
+  kart.append(
+    oge("strong", ogrenci.takma_ad), oge("small", `${ogrenci.seviye}. sınıf`),
+    oge("span", ogrenci.hedef || "Hedef yazılmamış"));
+  return kart;
 }
 
 // Bir istek sürerken öğrenci değiştirilirse yanıt yanlış öğrenciye yazılabilir.

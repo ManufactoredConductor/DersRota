@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DersRota - Danışman görünümü</title>
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header class="ust">
+    <h1><img src="logo.svg" alt="" width="36" height="36">DersRota</h1>
+    <nav class="sekmeler" aria-label="Görünümler">
+      <a href="index.html" data-ogrenci>Öğrenci</a>
+      <a href="danisman.html" data-ogrenci aria-current="page">Danışman</a>
+      <a href="yonetim.html">Yönetim</a>
+    </nav>
+    <div class="ogrenci-sec">
+      <label for="ogrenci-secimi">Öğrenci</label>
+      <select id="ogrenci-secimi"></select>
+    </div>
+  </header>
+
+  <p class="not">
+    <strong>Danışman görünümü.</strong> Yalnızca okunur, buradan hiçbir kayıt değiştirilemez.
+    Akademik kurallar örnektir.
+  </p>
+
+  <div id="genel-mesaj" class="mesaj" role="status" hidden></div>
+  <button type="button" id="yeniden-dene" hidden>Yeniden dene</button>
+
+  <p id="secim-yok" class="bos" hidden>İncelemek için bir öğrenci seçin.</p>
+
+  <main id="icerik" hidden>
+    <section id="danisman-ozet" aria-labelledby="ozet-baslik">
+      <h2 id="ozet-baslik"></h2>
+      <p id="ozet-hedef"></p>
+      <p id="ozet-durum" class="kural"></p>
+    </section>
+
+    <!-- Bu bölümü akademik-durum.js doldurur, öğrenci ekranıyla aynıdır. -->
+    <section id="akademik-durum" aria-labelledby="durum-baslik">
+      <h2 id="durum-baslik">Ders geçmişi</h2>
+      <dl id="ozet-sayilar" class="sayilar"></dl>
+      <h3>Tamamlanan</h3>
+      <ul id="tamamlanan" class="ders-listesi"></ul>
+      <h3>Devam eden</h3>
+      <ul id="devam-eden" class="ders-listesi"></ul>
+      <h3>Başarısız</h3>
+      <ul id="basarisiz" class="ders-listesi"></ul>
+      <h3>Planlanan</h3>
+      <ul id="planlanan" class="ders-listesi"></ul>
+    </section>
+
+    <section id="danisman-planlar" aria-labelledby="planlar-baslik">
+      <h2 id="planlar-baslik">Dönem planları</h2>
+      <div id="plan-kartlari"></div>
+    </section>
+
+    <section id="danisman-oneriler" aria-labelledby="oneriler-baslik">
+      <h2 id="oneriler-baslik">AI önerileri ve öğrencinin kararı</h2>
+      <p class="not">AI önerileri tavsiyedir, resmî akademik danışmanlık kararının yerine geçmez.</p>
+      <ul id="oneri-gecmisi" class="oneri-gecmisi"></ul>
+    </section>
+  </main>
+
+  <script src="ayarlar.js"></script>
+  <script src="ortak.js"></script>
+  <script src="akademik-durum.js"></script>
+  <script src="danisman.js"></script>
+</body>
+</html>

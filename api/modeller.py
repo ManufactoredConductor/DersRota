@@ -36,13 +36,17 @@ class Ders(DersGiris):
 
 
 class DonemGiris(BaseModel):
-    yil: int
+    yil: int = Field(ge=2000, le=2100)
     ad: Literal["Güz", "Bahar"]
     maks_akts: int = Field(gt=0)
 
 
-class Donem(DonemGiris):
+class Donem(BaseModel):
+    """Yanıtta sınır aranmaz: sınırdan önce eklenmiş bir dönem de okunabilmelidir."""
     id: int
+    yil: int
+    ad: str
+    maks_akts: int
 
 
 class OnkosulGiris(BaseModel):

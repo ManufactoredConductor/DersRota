@@ -57,7 +57,7 @@ Chromium'da, gerçek API ve veri tabanıyla, Playwright betiğiyle yapıldı. "A
 
 ## Bulunan hatalar: issue taslakları
 
-Aşağıdakiler var olan davranıştır, düzeltilmedi ve issue açılmadı.
+Aşağıdakiler 2. haftada bulundu ve 4. haftada giderildi. Sonuç: [kabul-testi.md](kabul-testi.md)
 
 ### Taslak 1: Dönem sınırı değişince onaylı plan ihlalli kalabiliyor
 

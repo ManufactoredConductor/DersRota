@@ -101,6 +101,10 @@ function planiAc(plan = null) {
   planListesiniCiz();
   plandakiDersleriCiz();
   adresiGuncelle(taslak.id);
+  // Onaydan sonra dönem sınırı, ön koşul veya ders kaydı değişmiş olabilir.
+  if (plan?.durum === "onaylandi" && !plan.denetim.gecerli) {
+    mesajGoster("plan-mesaj", "Bu plan onaylandıktan sonra kurallara aykırı hâle geldi. Yeniden düzenleyin.", "hata");
+  }
   if (plan) denetimiCiz(plan.denetim);
   else if (sonDonem) taslagiDenetle();
   else denetimiTemizle("");

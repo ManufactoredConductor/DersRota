@@ -1,34 +1,10 @@
 // AI önerileri: öneri isteme, karar verme ve öneri geçmişi (P3-14).
 // Burada kural yoktur: her kartın kural sonucunu API'deki kural motoru verir.
 
-const SAHTE_MODEL = "sahte-yanit";
-const KARAR_ADLARI = {
-  beklemede: "Karar bekliyor",
-  kabul: "Kabul edildi",
-  ret: "Reddedildi",
-  duzenlendi: "Düzenlendi",
-};
-
 let kartlar = [];  // ekranda karar bekleyen öneriler
 let oneriNo = 0;   // geç gelen eski öneri yanıtlarını ayırt etmek için
 
 // ---------- Çizim ----------
-
-const modelAdi = (model) => (model === SAHTE_MODEL ? "Örnek yanıt, gerçek AI değil" : `Model: ${model}`);
-
-// API tarihi UTC verir ("2026-12-28 09:30:00"), ekranda yerel saat gösterilir.
-const tarihYaz = (tarih) => new Date(`${tarih.replace(" ", "T")}Z`)
-  .toLocaleString("tr-TR", { dateStyle: "medium", timeStyle: "short" });
-
-// Metnin her satırını ayrı paragraf yapar.
-const paragraflar = (metin) => (metin ?? "").split("\n").filter(Boolean).map((satir) => oge("p", satir));
-
-function dugme(metin, tiklaninca, sinif = "") {
-  const yeni = oge("button", metin, sinif);
-  yeni.type = "button";
-  yeni.addEventListener("click", tiklaninca);
-  return yeni;
-}
 
 function kartHazirla(oneri) {
   const ders = oneri.onerilen_ders;

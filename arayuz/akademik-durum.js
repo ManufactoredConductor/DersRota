@@ -6,7 +6,25 @@ function dersSatiri(ders, ayrinti) {
   return satir;
 }
 
+// Üstteki üç sayı. Aynı ders birden çok kayıtta veya planda olsa da bir kez sayılır.
+function ozetSayilariCiz() {
+  const topla = (dersler) => [...new Map(dersler.map((ders) => [ders.id, ders.akts])).values()]
+    .reduce((toplam, akts) => toplam + akts, 0);
+  const kayitli = (durum) => veri.kayitlar.filter((kayit) => kayit.durum === durum).map((kayit) => kayit.ders);
+  const sayilar = [
+    ["Tamamlanan", topla(kayitli("tamamlandi"))],
+    ["Devam eden", topla(kayitli("devam_ediyor"))],
+    ["Planlanan", topla(veri.planlar.flatMap((plan) => plan.dersler))],
+  ];
+  bul("ozet-sayilar").replaceChildren(...sayilar.map(([ad, akts]) => {
+    const kutu = oge("div");
+    kutu.append(oge("dt", ad), oge("dd", `${akts} AKTS`));
+    return kutu;
+  }));
+}
+
 function akademikDurumuCiz() {
+  ozetSayilariCiz();
   const kayitSatirlari = (durum) => veri.kayitlar
     .filter((kayit) => kayit.durum === durum)
     .map((kayit) => dersSatiri(

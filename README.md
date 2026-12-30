@@ -4,7 +4,47 @@ DersRota, öğrencinin aldığı dersleri, akademik hedefini ve dönem planını
 
 > AI önerileri tavsiye niteliğindedir, resmî akademik danışmanlık kararının yerine geçmez. Projedeki akademik kurallar örnektir ve yalnızca sentetik veri kullanılır.
 
-**Durum:** Analiz ve tasarım aşaması. Kurulum adımları kod eklendikçe yazılacaktır.
+![DersRota karşılama ekranı](Docs/ekran-goruntuleri/karsilama.png)
+
+## Hızlı başlangıç (Windows)
+
+Python 3.11 veya üstü gerekir. Proje kök klasöründe bir kez:
+
+```
+python -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python db/init_db.py
+```
+
+Her çalıştırmada iki ayrı pencere açın:
+
+```
+.venv\Scripts\python -m uvicorn api.main:app
+```
+```
+.venv\Scripts\python -m http.server 5500 --directory arayuz
+```
+
+| Görünüm | Adres |
+|---|---|
+| Öğrenci | http://127.0.0.1:5500 |
+| Danışman | http://127.0.0.1:5500/danisman.html |
+| Yönetim | http://127.0.0.1:5500/yonetim.html |
+| API belgeleri | http://127.0.0.1:8000/docs |
+
+AI önerisi için `.env` dosyası gerekir: [Docs/ai-kullanimi.md](Docs/ai-kullanimi.md). Dosya yoksa öneri dışındaki her şey çalışır.
+
+Testler: `.venv\Scripts\python -m pytest`
+
+## Belgeler
+
+| Konu | Belge |
+|---|---|
+| Kullanım ve örnek senaryo | [kullanici-kilavuzu.md](Docs/kullanici-kilavuzu.md), [demo-senaryosu.md](Docs/demo-senaryosu.md) |
+| Gereksinim ve kabul testleri | [gereksinimler.md](Docs/gereksinimler.md), [kabul-testi.md](Docs/kabul-testi.md) |
+| Kurallar ve veri modeli | [akademik-kurallar.md](Docs/akademik-kurallar.md), [er-diyagrami.md](Docs/er-diyagrami.md) |
+| AI | [ai-tasarimi.md](Docs/ai-tasarimi.md), [ai-kullanimi.md](Docs/ai-kullanimi.md), [ai-degerlendirme.md](Docs/ai-degerlendirme.md) |
+| Güvenlik ve gizlilik | [guvenlik-kontrol-listesi.md](Docs/guvenlik-kontrol-listesi.md) |
 
 ## Ekip (Proje 3, Grup 2)
 
@@ -15,7 +55,7 @@ DersRota, öğrencinin aldığı dersleri, akademik hedefini ve dönem planını
 | Nilay | Dokümantasyon |
 | Çağrı | Test |
 
-Görevler [GitHub issue panosunda](https://github.com/ManufactoredConductor/DersRota/issues) izlenir.
+Görevler [GitHub issue panosunda](https://github.com/ManufactoredConductor/YG-Proje3-Grup2/issues) izlenir.
 
 ## MVP tanımı
 
@@ -39,8 +79,9 @@ Görevler [GitHub issue panosunda](https://github.com/ManufactoredConductor/Ders
 
 ### MVP sonrası
 
-- Danışman bakış açısıyla plan ve geçmiş görüntüleme (FR-10). Şartnamede yer aldığı için MVP biter bitmez, teslimden önce eklenecektir.
-- PWA özellikleri: ana ekrana ekleme, çevrimdışı plan görüntüleme, bildirim (isteğe bağlı bonus).
+- Danışman bakış açısıyla plan ve geçmiş görüntüleme (FR-10): eklendi.
+- Ders, dönem ve ders kaydı yönetim ekranı (FR-02): eklendi.
+- Yapılmadı: PWA özellikleri: ana ekrana ekleme, çevrimdışı plan görüntüleme, bildirim (isteğe bağlı bonus).
 
 ### Kapsam dışı
 
